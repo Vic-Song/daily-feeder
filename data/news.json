@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:07:29.152747+00:00",
+  "generatedAt": "2026-11-29T07:30:06.859888+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -12,69 +12,238 @@
   "failedTopics": [],
   "items": [
     {
-      "id": "news-7f2b87ee44426eb6",
+      "id": "news-8d9e0102a5825d4a",
       "type": "news",
-      "category": "新闻 · 体育",
+      "category": "新闻 · 教育",
       "icon": "▤",
       "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中国队晋级2027年世界棒球12强赛正赛",
-      "body": "2027年世界棒球12强赛资格赛(中山赛区)(简称“中山…",
+      "title": "全国中小学校长齐聚河南郑州研讨AI赋能教育",
+      "body": "第二届全国中小学校长创新发展论坛28日在郑州航空港经济…",
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739464.shtml",
-      "publishedAt": "2026-11-28T15:47:03+00:00"
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-29/10739596.shtml",
+      "publishedAt": "2026-11-29T07:21:22+00:00"
     },
     {
-      "id": "news-b2f8aa467aa2f2df",
+      "id": "news-dce0d7d7a07d74f2",
       "type": "news",
       "category": "新闻 · 体育",
       "icon": "▤",
       "kicker": "A HEADLINE TO EXPLORE",
-      "title": "国际乒联成都混团世界杯签表出炉",
-      "body": "2026年成都国际乒联混合团体世界杯(成都混团世界杯)签表28日出…",
+      "title": "粤超在广州收官 深圳队全胜夺冠",
+      "body": "2026年冠旭电子cleer·广东省城市足球超级联赛(简称“粤超”…",
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739452.shtml",
-      "publishedAt": "2026-11-28T14:17:36+00:00"
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739585.shtml",
+      "publishedAt": "2026-11-29T06:52:13+00:00"
     },
     {
-      "id": "news-a2a514f97fee2771",
+      "id": "news-ad67d8926821f62b",
       "type": "news",
       "category": "新闻 · 体育",
       "icon": "▤",
       "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027澳网亚太区外卡赛收官 施晗斩获女单正赛外卡",
-      "body": "2027澳大利亚网球公开赛亚太区外卡赛(下称“…",
+      "title": "首届亚洲大师马拉松赛在安徽举行",
+      "body": "首届亚洲大师马拉松赛29日在安徽省黄山市黄山区鸣枪开赛。该项赛事与…",
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739453.shtml",
-      "publishedAt": "2026-11-28T14:17:14+00:00"
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739584.shtml",
+      "publishedAt": "2026-11-29T06:28:25+00:00"
     },
     {
-      "id": "news-f2d8dc91abfd8d3b",
+      "id": "news-41e35c19f710fedf",
       "type": "news",
       "category": "新闻 · 体育",
       "icon": "▤",
       "kicker": "A HEADLINE TO EXPLORE",
-      "title": "双奥文化进校园活动走进北京科技大学",
-      "body": "由北京奥运城市发展促进会、北京科技大学联合主办的“双奥文化进校…",
+      "title": "“跟着赛事去旅行”：2026黄山马拉松“赛事护照”激活体育文旅消费",
+      "body": "29日，2026黄山马拉松暨首…",
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739437.shtml",
-      "publishedAt": "2026-11-28T13:27:08+00:00"
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739582.shtml",
+      "publishedAt": "2026-11-29T06:25:11+00:00"
     },
     {
-      "id": "news-b0143f3fff84c3e0",
+      "id": "news-4afc5539ed538969",
       "type": "news",
       "category": "新闻 · 体育",
       "icon": "▤",
       "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年海南自贸港世界动力艇大赛暨中国摩托艇超级联赛开幕",
-      "body": "2026年海南自贸港世界动力艇大赛暨中…",
+      "title": "家校社协同赋能少年健身 北京青少年科学健身系列活动收官",
+      "body": "“奔跑吧·少年”2026年北京市青少年科学…",
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739431.shtml",
-      "publishedAt": "2026-11-28T13:20:41+00:00"
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739579.shtml",
+      "publishedAt": "2026-11-29T06:22:57+00:00"
+    },
+    {
+      "id": "news-5ebe6f02f81a8301",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中国男子冰球职业联赛（深圳赛区）收官 北京队战胜深圳队",
+      "body": "2026-2027赛季中国男子冰球职业联赛…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739575.shtml",
+      "publishedAt": "2026-11-29T06:18:43+00:00"
+    },
+    {
+      "id": "news-09c7b62f37f14e16",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年世界定向排位赛在舟山定海燃情开跑",
+      "body": "2026年世界定向排位赛浙江舟山定海站比赛近日在定海区…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739574.shtml",
+      "publishedAt": "2026-11-29T06:15:01+00:00"
+    },
+    {
+      "id": "news-e7e23a517a2417dc",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "近500名粤港澳青少年剑客齐聚江门“以赛会友”",
+      "body": "“中国体育彩票”2026年粤港澳大湾区青少年击剑比…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739572.shtml",
+      "publishedAt": "2026-11-29T06:04:18+00:00"
+    },
+    {
+      "id": "news-fec7023486802f4d",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "斯诺克英锦赛：常冰玉赢下“中国德比”率先晋级16强",
+      "body": "2026斯诺克英锦赛当地时间28日在英国约克开…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739559.shtml",
+      "publishedAt": "2026-11-29T06:03:20+00:00"
+    },
+    {
+      "id": "news-083a03e5053be181",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026萨马兰奇杯气排球超级精英总决赛宜宾启幕",
+      "body": "宜宾长江首城·2026萨马兰奇杯气排球超级精英赛总…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739558.shtml",
+      "publishedAt": "2026-11-29T06:01:18+00:00"
+    },
+    {
+      "id": "news-603b0e724bc5c480",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "全国200名水上项目好手齐聚广州逐波竞速",
+      "body": "中国体育彩票—2026年“流溪烟渚”第三届赛艇季暨环湖徒…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-29/10739554.shtml",
+      "publishedAt": "2026-11-29T05:59:58+00:00"
+    },
+    {
+      "id": "news-cbd423f4f08a4d3f",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+      "body": "2026花地文学榜年度盛典28日在位于…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+      "publishedAt": "2026-11-29T05:17:27+00:00"
+    },
+    {
+      "id": "news-5999088f48747f66",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "文艺并重、素养为先 2027年艺术类专业省级统考陆续开考",
+      "body": "2027年艺术类专业省级统考陆续开考，按…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-29/10739535.shtml",
+      "publishedAt": "2026-11-29T03:47:13+00:00"
+    },
+    {
+      "id": "news-703ddb56ac61e384",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
+      "body": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
+      "publishedAt": "2026-11-29T02:59:24+00:00"
+    },
+    {
+      "id": "news-731bc69b91fd8334",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "还在“趁热吃”？餐桌上这个习惯，或是食管癌推手！",
+      "body": "还在“趁热吃”？餐桌上这个习惯，或是食管癌推手！…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/11-29/10739501.shtml",
+      "publishedAt": "2026-11-29T01:57:05+00:00"
+    },
+    {
+      "id": "news-98bac05436cb255c",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "历时10年编纂 《岭南园林》丛书出版发布",
+      "body": "《岭南园林》丛书新书发布、岭南园林学术活动暨2026年中…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739500.shtml",
+      "publishedAt": "2026-11-29T01:55:51+00:00"
+    },
+    {
+      "id": "news-862f93af054da8a7",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "多所高校探索建设无手机自习室 “主动隔绝”手机为何受热捧？",
+      "body": "近期有多所高校通过发布倡议、提供配套措…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-29/10739478.shtml",
+      "publishedAt": "2026-11-29T00:44:21+00:00"
+    },
+    {
+      "id": "news-038940b3011abeab",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "30岁后悄悄流失 肌肉要趁早攒起来",
+      "body": "101岁的丁奶奶精神头十足",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/11-29/10739475.shtml",
+      "publishedAt": "2026-11-29T00:31:26+00:00"
     },
     {
       "id": "news-2d2e9f18adf3f874",
@@ -90,32 +259,6 @@
       "publishedAt": "2026-11-28T13:14:11+00:00"
     },
     {
-      "id": "news-26b2c1f7a407998a",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "短道速滑世巡赛上海站：中国队收获两枚铜牌",
-      "body": "2026—2027赛季国际滑联短道速滑世界巡回赛上海站2…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739415.shtml",
-      "publishedAt": "2026-11-28T13:05:46+00:00"
-    },
-    {
-      "id": "news-ada882d533b5f110",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“千年瓷都”上演匹克球对决 百余选手挥拍竞逐促体旅相融",
-      "body": "2026“李宁杯”匹克球巡回赛铜川站28日…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739407.shtml",
-      "publishedAt": "2026-11-28T12:58:08+00:00"
-    },
-    {
       "id": "news-96eb1c9038ca1d9a",
       "type": "news",
       "category": "新闻 · 文化",
@@ -127,19 +270,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-28/10739403.shtml",
       "publishedAt": "2026-11-28T12:52:36+00:00"
-    },
-    {
-      "id": "news-4ebf1fdfdd02672d",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "近500名全国骑行爱好者“骑”聚广州增城",
-      "body": "“中国体育彩票”2026环粤港澳大湾区城市自行车挑战赛(…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml",
-      "publishedAt": "2026-11-28T12:38:21+00:00"
     },
     {
       "id": "news-67e93f617e6d1faf",
@@ -166,19 +296,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-28/10739369.shtml",
       "publishedAt": "2026-11-28T12:12:23+00:00"
-    },
-    {
-      "id": "news-85c95e2fc56a5b7b",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "22国留学生齐对弈中国北疆",
-      "body": "11月28日，2026首届黑龙江省高校留学生象棋年度嘉年华在哈尔滨举办…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739366.shtml",
-      "publishedAt": "2026-11-28T12:00:07+00:00"
     },
     {
       "id": "news-1f9279749483483d",
@@ -220,19 +337,6 @@
       "publishedAt": "2026-11-28T10:54:21+00:00"
     },
     {
-      "id": "news-202aada5722cc441",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "300余名青少年齐聚庐山西海展开匹克球竞技",
-      "body": "11月28日，2026“李宁杯”中国匹克球巡回赛青少年…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/11-28/10739335.shtml",
-      "publishedAt": "2026-11-28T10:52:41+00:00"
-    },
-    {
       "id": "news-20d028d0a34ff686",
       "type": "news",
       "category": "新闻 · 文化",
@@ -257,45 +361,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-28/10739326.shtml",
       "publishedAt": "2026-11-28T10:38:10+00:00"
-    },
-    {
-      "id": "news-a12d073171e0391a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "网络文化综艺《非遗之城·守护季》研讨会举行",
-      "body": "由国家广播电视总局网络视听节目管理司指导、中国电视艺术…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-28/10739317.shtml",
-      "publishedAt": "2026-11-28T10:05:07+00:00"
-    },
-    {
-      "id": "news-4d03e289f39a3ce0",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中国艺术研究院第四届学术提名发布 涵盖戏曲、音乐、美术、红学和舞蹈",
-      "body": "中国艺术研究院第四届学术提名活…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-28/10739313.shtml",
-      "publishedAt": "2026-11-28T09:59:22+00:00"
-    },
-    {
-      "id": "news-d56e3f2dc67c2d2b",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "俄罗斯电影艺术交流周在福州启幕 三项合作签约",
-      "body": "作为2026年海上丝绸之路国际文化旅游节的重要活动，…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-28/10739292.shtml",
-      "publishedAt": "2026-11-28T09:08:40+00:00"
     },
     {
       "id": "news-5e39df09f320d978",
@@ -389,19 +454,6 @@
       "publishedAt": "2026-11-27T08:37:01+00:00"
     },
     {
-      "id": "news-b8a94de27b89329c",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "全国95所高校队伍在重庆比拼AI应用能力",
-      "body": "11月26日至27日，2026年大学生“AI+信息素养”…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-27/10738640.shtml",
-      "publishedAt": "2026-11-27T04:28:04+00:00"
-    },
-    {
       "id": "news-538dd6324060f9a1",
       "type": "news",
       "category": "新闻 · 创意",
@@ -413,32 +465,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/11-27/10738629.shtml",
       "publishedAt": "2026-11-27T03:43:06+00:00"
-    },
-    {
-      "id": "news-7b7257dddafcb748",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "北大探索“师生共创”：学生当CEO，跨越成果转化“死亡谷”",
-      "body": "老师找合伙人、学校对接资源、学生推动落…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-27/10738617.shtml",
-      "publishedAt": "2026-11-27T03:16:56+00:00"
-    },
-    {
-      "id": "news-b07b83fdeff0125f",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "给校园App瘦身，要把选择权还给师生",
-      "body": "近日，“校园App臃肿”的话题冲上热搜，仅微博平台的相关话题…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/11-27/10738558.shtml",
-      "publishedAt": "2026-11-27T02:07:58+00:00"
     },
     {
       "id": "news-285aea8dd1cfb21a",
@@ -465,19 +491,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/11-26/10738234.shtml",
       "publishedAt": "2026-11-26T09:33:22+00:00"
-    },
-    {
-      "id": "news-2d9cf1a0c423cf47",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "真相来了丨冲锋衣“有氟”≠不好！别被“无氟”营销带偏",
-      "body": "天气越来越冷，冲锋衣成为不少消费者出行的必备…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/11-26/10737864.shtml",
-      "publishedAt": "2026-11-25T23:27:13+00:00"
     }
   ]
 }
