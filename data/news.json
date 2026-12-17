@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:09:43.267142+00:00",
+  "generatedAt": "2026-12-17T22:07:35.400443+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,58 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-fa2ad13939277d38",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
+      "body": "2026-2027赛季中国男子篮球职业联赛(…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
+      "publishedAt": "2026-12-17T15:47:48+00:00"
+    },
+    {
+      "id": "news-8dc2ff6810e1af3b",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2030年世界杯名额分配方案确定 中国队“抢票”难度几何？",
+      "body": "当地时间16日，国际足联理事会在卡塔尔…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750720.shtml",
+      "publishedAt": "2026-12-17T14:06:45+00:00"
+    },
+    {
+      "id": "news-3b0c607ab0b7af33",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "全国大学生滑雪联赛（华北赛区）在河北举办",
+      "body": "14日至15日，学体联2026-2027年全国大学生滑雪…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750713.shtml",
+      "publishedAt": "2026-12-17T14:00:48+00:00"
+    },
+    {
+      "id": "news-a4dd78078680d04e",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "一稻万年：一座馆如何装下“远古中华第一村”？",
+      "body": "题：一稻万年：一座馆如何装下“远古中华第一村”？",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750680.shtml",
+      "publishedAt": "2026-12-17T13:46:06+00:00"
+    },
     {
       "id": "news-d28c1146270d7d18",
       "type": "news",
@@ -194,19 +246,6 @@
       "publishedAt": "2026-12-17T09:05:44+00:00"
     },
     {
-      "id": "news-f0b219bc7a730f70",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "绵绵吉祥 喜气洋洋！2027年总台春晚主题、主标识发布",
-      "body": "绵绵祥瑞至，户户喜洋洋。12月17日，中央…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750429.shtml",
-      "publishedAt": "2026-12-17T09:03:34+00:00"
-    },
-    {
       "id": "news-40f06c2a471a303f",
       "type": "news",
       "category": "新闻 · 体育",
@@ -233,32 +272,6 @@
       "publishedAt": "2026-12-17T08:20:28+00:00"
     },
     {
-      "id": "news-df943f118062124d",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026广州马拉松赛文明倡议书发布",
-      "body": "据广州马拉松赛微信公众号消息，2026广州马拉松赛将于12月2…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750355.shtml",
-      "publishedAt": "2026-12-17T07:56:23+00:00"
-    },
-    {
-      "id": "news-6089268ec817d9ae",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "举重多哈奥运资格赛：李雯雯夺冠 中国举重队获11金17银7铜",
-      "body": "当地时间16日，国际举联洛杉矶奥运会…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750326.shtml",
-      "publishedAt": "2026-12-17T06:56:59+00:00"
-    },
-    {
       "id": "news-57762a3d4588873a",
       "type": "news",
       "category": "新闻 · 生活",
@@ -270,19 +283,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750308.shtml",
       "publishedAt": "2026-12-17T06:44:25+00:00"
-    },
-    {
-      "id": "news-2a29cba392abd744",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中网斩获WTA两项年度大奖 赛事品质与团队实力获国际认可",
-      "body": "2026年女子网球选手协会(WTA)年度…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750314.shtml",
-      "publishedAt": "2026-12-17T06:43:43+00:00"
     },
     {
       "id": "news-714851e75eec9fee",
