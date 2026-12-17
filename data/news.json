@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T21:06:03.739352+00:00",
+  "generatedAt": "2026-12-17T05:55:00.018667+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,149 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-d4e5cd5199d11d85",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "福建莆田湄洲妈祖起驾赴泰国巡安",
+      "body": "湄洲妈祖起驾仪式17日在福建省莆田市湄洲妈祖祖庙天后宫举行，“中泰…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750227.shtml",
+      "publishedAt": "2026-12-17T04:44:32+00:00"
+    },
+    {
+      "id": "news-b9027a092f3b6645",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "长春大冬会将至 “流动的小名片”诚意满满迎宾客",
+      "body": "长春2027第33届世界大学生冬季运动会将于明年1…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750210.shtml",
+      "publishedAt": "2026-12-17T03:55:00+00:00"
+    },
+    {
+      "id": "news-3bbc1d34180f91c1",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "新一轮雨雪冰冻过程来袭 中东部大部气温持续偏低",
+      "body": "中国天气网讯 未来三天(12月17日至19日)，新…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750203.shtml",
+      "publishedAt": "2026-12-17T03:22:40+00:00"
+    },
+    {
+      "id": "news-431675681c5688dc",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "南方多地冻雨来袭：如何形成、危害多大？",
+      "body": "新华社武汉12月16日电(记者张阳)近期，大范围雨雪冰冻天…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml",
+      "publishedAt": "2026-12-17T02:42:42+00:00"
+    },
+    {
+      "id": "news-407728aabb2d6bde",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2030年世界杯名额分配方案确定 亚洲区获8个直通名额",
+      "body": "当地时间16日，国际足联理事会在卡塔尔多哈…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750157.shtml",
+      "publishedAt": "2026-12-17T02:30:01+00:00"
+    },
+    {
+      "id": "news-daef01668caa390e",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "问界以智慧科技点亮第三届华语音乐文学盛典",
+      "body": "12月16日，第三届华语音乐文学盛典暨问界2026华语音…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
+      "publishedAt": "2026-12-17T02:26:57+00:00"
+    },
+    {
+      "id": "news-817a8cf362a9e5ff",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "好故事如何被出版、阅读和看见：番茄小说携手香港联合出版集团举办作家对谈",
+      "body": "近日，番茄小说与香港联合出…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml",
+      "publishedAt": "2026-12-17T02:26:15+00:00"
+    },
+    {
+      "id": "news-df861d1d800ebc61",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "教育部公布2027年全国硕士研究生招生考试违法违规行为举报电话",
+      "body": "据教育部网站消息，2027年全国硕…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-17/10750109.shtml",
+      "publishedAt": "2026-12-17T01:25:06+00:00"
+    },
+    {
+      "id": "news-97ad44c428f6998f",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "牙没刷好，竟然会助推癌细胞转移？看完立马想去刷牙！",
+      "body": "中国科学家发现：牙没刷好，竟然会助推癌细胞转移…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750102.shtml",
+      "publishedAt": "2026-12-17T01:09:31+00:00"
+    },
+    {
+      "id": "news-bc11d67d3fe9efc6",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
+      "body": "真相来了丨“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750092.shtml",
+      "publishedAt": "2026-12-17T00:00:03+00:00"
+    },
+    {
+      "id": "news-c9a6f803fce64154",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
+      "body": "冬天，各种保暖衣物五花八门，其中羊毛衫成为了很…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750080.shtml",
+      "publishedAt": "2026-12-16T23:42:20+00:00"
+    },
     {
       "id": "news-4b3699600a6ba0b1",
       "type": "news",
@@ -142,19 +285,6 @@
       "publishedAt": "2026-12-16T10:48:49+00:00"
     },
     {
-      "id": "news-a5dbfdf0e6639b73",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "耄耋作家水运宪写完长篇《豹变》：“我的心已经放下来了”",
-      "body": "水运宪长篇小说《豹变》研讨会日前在北京现代…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-16/10749902.shtml",
-      "publishedAt": "2026-12-16T10:48:43+00:00"
-    },
-    {
       "id": "news-3b4d0be822ae4ba1",
       "type": "news",
       "category": "新闻 · 体育",
@@ -166,19 +296,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-16/10749864.shtml",
       "publishedAt": "2026-12-16T09:46:58+00:00"
-    },
-    {
-      "id": "news-a331c37b0c72c14e",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“熔铅算网”搬上荧屏 微短剧聚焦渔村法庭日常",
-      "body": "12月15日，聚焦渔村法庭故事的微短剧《我在渔村当法…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-16/10749834.shtml",
-      "publishedAt": "2026-12-16T09:30:09+00:00"
     },
     {
       "id": "news-da8cdbb64914013e",
@@ -205,19 +322,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-16/10749784.shtml",
       "publishedAt": "2026-12-16T08:48:39+00:00"
-    },
-    {
-      "id": "news-68aac08be4a12618",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "《广州风云》开播",
-      "body": "《广州风云》一席逐利海报 图片来源：北青网 12月16日晚，古装商海传奇剧《广州…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-16/10749773.shtml",
-      "publishedAt": "2026-12-16T08:18:57+00:00"
     },
     {
       "id": "news-59eb732162dd7401",
@@ -311,45 +415,6 @@
       "publishedAt": "2026-12-16T06:11:22+00:00"
     },
     {
-      "id": "news-a74879f8cb2ccb14",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "斯诺克苏格兰公开赛：赵心童、常冰玉零封过关 中国12人进32强",
-      "body": "2026斯诺克苏格兰公开赛当地时间…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-16/10749581.shtml",
-      "publishedAt": "2026-12-16T05:01:31+00:00"
-    },
-    {
-      "id": "news-7e64d26f73e37485",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "世界赛车运动期待更多中国力量",
-      "body": "12月12日晚，上海西岸国际会展中心，国际汽车联合会(FIA，以下简…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-16/10749452.shtml",
-      "publishedAt": "2026-12-16T01:27:51+00:00"
-    },
-    {
-      "id": "news-81f20ed6803b5b7b",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "用废弃鹅毛自制羽绒服，有风险",
-      "body": "用废弃鹅毛自制羽绒服，有风险",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-15/10749027.shtml",
-      "publishedAt": "2026-12-15T09:32:35+00:00"
-    },
-    {
       "id": "news-3b92ec0952491679",
       "type": "news",
       "category": "新闻 · 教育",
@@ -415,19 +480,6 @@
       "publishedAt": "2026-12-15T07:56:21+00:00"
     },
     {
-      "id": "news-9e93e33bda995c37",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "冬季登山，莫忘安全细节",
-      "body": "冬季登山，莫忘安全细节(健身服务站)",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-15/10748944.shtml",
-      "publishedAt": "2026-12-15T07:52:17+00:00"
-    },
-    {
       "id": "news-8080d1793fecdb73",
       "type": "news",
       "category": "新闻 · 教育",
@@ -454,19 +506,6 @@
       "publishedAt": "2026-12-15T03:26:29+00:00"
     },
     {
-      "id": "news-596d00d685b03202",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "为什么车厘子历经一个月到中国还不坏？买回家没几天就坏了？",
-      "body": "入冬之后，占领餐桌的水果除了柑橘类，就是…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-15/10748845.shtml",
-      "publishedAt": "2026-12-15T03:10:02+00:00"
-    },
-    {
       "id": "news-258101d5607803a0",
       "type": "news",
       "category": "新闻 · 教育",
@@ -480,32 +519,6 @@
       "publishedAt": "2026-12-15T02:58:07+00:00"
     },
     {
-      "id": "news-448fa90d7b69a324",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "这种蔬菜降压降脂还增强免疫力 可惜营养丰富的部分总是被扔掉",
-      "body": "芹菜",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-15/10748714.shtml",
-      "publishedAt": "2026-12-14T23:43:49+00:00"
-    },
-    {
-      "id": "news-8ea4e37210956600",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "收到地震预警信息后怎么做？这四个动作需牢记",
-      "body": "中国地震台网正式测定：12月14日5时13分在甘肃白银…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-14/10748614.shtml",
-      "publishedAt": "2026-12-14T12:54:43+00:00"
-    },
-    {
       "id": "news-82fc0f99837d5b2c",
       "type": "news",
       "category": "新闻 · 教育",
@@ -517,19 +530,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-14/10748396.shtml",
       "publishedAt": "2026-12-14T08:57:12+00:00"
-    },
-    {
-      "id": "news-8e50d5be53adc045",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "广州校园里的“世界课堂”：先认识自己，才能走向世界",
-      "body": "题：广州校园里的“世界课堂”：先认识自己，才能…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-14/10748221.shtml",
-      "publishedAt": "2026-12-14T04:36:28+00:00"
     }
   ]
 }
