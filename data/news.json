@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T12:49:48.418541+00:00",
+  "generatedAt": "2026-12-18T22:01:06.521093+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,149 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-d92dcd0a1f1fe1d8",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名",
+      "body": "18日晚，2026-2027赛季中国男子篮球职…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml",
+      "publishedAt": "2026-12-18T16:29:20+00:00"
+    },
+    {
+      "id": "news-e0bc0158c27da800",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
+      "body": "牛肉堪称“天然补气食材”，其优质蛋白质含量高，有助于提高免…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
+      "publishedAt": "2026-12-18T16:00:56+00:00"
+    },
+    {
+      "id": "news-955a9765b328ad17",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "女子中巡锦标赛：陈恩慧夺首胜 任怡嘉获封年度积分王",
+      "body": "2026女子中巡锦标赛18日在广东珠海落幕。马…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10751409.shtml",
+      "publishedAt": "2026-12-18T13:57:14+00:00"
+    },
+    {
+      "id": "news-3f2e80352705d115",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“冰雪绘丹青”哈尔滨优秀美术作品展开幕",
+      "body": "12月18日，由哈尔滨市文学艺术界联合会主办的“美术里的新…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
+      "publishedAt": "2026-12-18T13:54:20+00:00"
+    },
+    {
+      "id": "news-3a03984b3bc6504c",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年中国篮球名人堂入堂名单公布 巴特尔等名宿入选",
+      "body": "中国篮球协会18日晚公布2026年中国篮球…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10751400.shtml",
+      "publishedAt": "2026-12-18T13:50:26+00:00"
+    },
+    {
+      "id": "news-9afffee96f0527be",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“秦马跃山河——秦陵宝藏系列展”在秦始皇帝陵博物院开展",
+      "body": "“秦马跃山河——秦陵宝藏系列展”18日在西…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751384.shtml",
+      "publishedAt": "2026-12-18T13:37:43+00:00"
+    },
+    {
+      "id": "news-47cb270eb0d51284",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中法马主题文化展登陆香港 以马为媒促进文明交流互鉴",
+      "body": "“驭·鉴——中法马主题文化展”(香港站)开幕典…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751383.shtml",
+      "publishedAt": "2026-12-18T13:36:31+00:00"
+    },
+    {
+      "id": "news-1d33b4a67b9bacf0",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“翰墨绘长征”展在杭开幕 国美师生以画笔重走长征路",
+      "body": "12月18日，“翰墨绘长征——纪念中国工农红军…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751362.shtml",
+      "publishedAt": "2026-12-18T13:14:49+00:00"
+    },
+    {
+      "id": "news-b47e05c11f9ca1d6",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中国网文出海发力“全球本土化” 助力漫剧海外市场爆发",
+      "body": "《2026中国网络文学出海趋势报告》18日在…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751352.shtml",
+      "publishedAt": "2026-12-18T13:13:07+00:00"
+    },
+    {
+      "id": "news-ba929a5f84de6b46",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "宁夏首个标准室内真冰场正式启用",
+      "body": "12月18日，宁夏首个标准室内真冰场——贺兰山全民健身中心滑冰馆在…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10751335.shtml",
+      "publishedAt": "2026-12-18T12:58:30+00:00"
+    },
+    {
+      "id": "news-57e7feb27a9a080f",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "广西北海泳池伉俪携手逐梦残运 碧波书写自强人生",
+      "body": "12月18日，广西第十一届残疾人运动会暨第六届特殊…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10751315.shtml",
+      "publishedAt": "2026-12-18T12:57:56+00:00"
+    },
     {
       "id": "news-58caada5afcff62a",
       "type": "news",
@@ -90,19 +233,6 @@
       "publishedAt": "2026-12-18T11:13:14+00:00"
     },
     {
-      "id": "news-9c935c50733d18b3",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "山西汾阳新石器时代遗址呈现仰韶文化向龙山文化过渡",
-      "body": "山西省考古研究院18日公布山西汾阳西门外遗址发掘…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml",
-      "publishedAt": "2026-12-18T10:14:42+00:00"
-    },
-    {
       "id": "news-49ecd77340b35b4c",
       "type": "news",
       "category": "新闻 · 体育",
@@ -114,58 +244,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10751194.shtml",
       "publishedAt": "2026-12-18T10:11:34+00:00"
-    },
-    {
-      "id": "news-06a84a73e4797dc0",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "直播海报：民歌大观“民歌新韵·拾光共声”特别节目",
-      "body": "来自文化栏目的一条消息，点击原文查看具体内容。",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751148.shtml",
-      "publishedAt": "2026-12-18T09:24:23+00:00"
-    },
-    {
-      "id": "news-9e0dfc5f9c677acb",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "科技助力古籍修复项目（2026）启动 将抢救性修复《赵城金藏》等珍贵典籍",
-      "body": "由中国文物保护基金会、国…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml",
-      "publishedAt": "2026-12-18T08:55:17+00:00"
-    },
-    {
-      "id": "news-528dc6b3984aac23",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "国话开启经典话剧《四世同堂》“第二现场” 观众千里共赏同一台戏",
-      "body": "中国国家话剧院经典话剧《四世同堂》…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751101.shtml",
-      "publishedAt": "2026-12-18T08:45:51+00:00"
-    },
-    {
-      "id": "news-49b95a7305cb210b",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "扬州首本企业家访谈录《天下新扬商》首发 “梅岭荟客厅”同步启用",
-      "body": "18日，“贤商聚梅岭 实业兴扬州—…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751083.shtml",
-      "publishedAt": "2026-12-18T08:39:16+00:00"
     },
     {
       "id": "news-0b3f6fb4988591de",
@@ -207,32 +285,6 @@
       "publishedAt": "2026-12-18T06:46:21+00:00"
     },
     {
-      "id": "news-0a13a0d5669d63e5",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "女子中巡锦标赛：陈恩慧领先任怡嘉3杆争冠",
-      "body": "2026女子中巡锦标赛第二轮17日在广东珠海战罢。马来西…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10750918.shtml",
-      "publishedAt": "2026-12-18T04:42:39+00:00"
-    },
-    {
-      "id": "news-f754f34e834f5fcf",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "冰雪微笑曲线 | 以冰雪为媒 赛事与城市双向赋能",
-      "body": "央广网长春12月17日消息(记者舒震 实习记者杨…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10750898.shtml",
-      "publishedAt": "2026-12-18T03:46:20+00:00"
-    },
-    {
       "id": "news-07a98ae5d62fc14f",
       "type": "news",
       "category": "新闻 · 生活",
@@ -246,32 +298,6 @@
       "publishedAt": "2026-12-18T03:23:12+00:00"
     },
     {
-      "id": "news-4263a3646aa83c70",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026抚仙湖高原国际帆船精英赛开赛 39支中外队伍扬帆竞逐",
-      "body": "17日，2026抚仙湖高原国际帆船精…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10750833.shtml",
-      "publishedAt": "2026-12-18T02:23:13+00:00"
-    },
-    {
-      "id": "news-96fd9e64cc04e4eb",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026中国怒江皮划艇野水国际公开赛在泸水市开桨",
-      "body": "17日，2026中国怒江皮划艇野水国际公开赛在云…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-18/10750825.shtml",
-      "publishedAt": "2026-12-18T02:14:51+00:00"
-    },
-    {
       "id": "news-3321fd3cb6bfa0a8",
       "type": "news",
       "category": "新闻 · 教育",
@@ -283,19 +309,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-18/10750776.shtml",
       "publishedAt": "2026-12-18T01:06:11+00:00"
-    },
-    {
-      "id": "news-fa2ad13939277d38",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
-      "body": "2026-2027赛季中国男子篮球职业联赛(…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
-      "publishedAt": "2026-12-17T15:47:48+00:00"
     },
     {
       "id": "news-57762a3d4588873a",
@@ -426,19 +439,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-16/10749697.shtml",
       "publishedAt": "2026-12-16T07:01:29+00:00"
-    },
-    {
-      "id": "news-1dd46e626d0a7afe",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "连短信都没发过，哪来的彩信费用？",
-      "body": "连短信都没发过，哪来的彩信费用？",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-16/10749681.shtml",
-      "publishedAt": "2026-12-16T07:00:41+00:00"
     }
   ]
 }
