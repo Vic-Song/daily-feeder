@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T12:13:56.443660+00:00",
+  "generatedAt": "2026-12-19T17:09:29.348011+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,149 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-44d63482c7bdc64a",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
+      "body": "2026年接近尾声，公司年会、亲友聚餐接踵而至。",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
+      "publishedAt": "2026-12-19T15:48:03+00:00"
+    },
+    {
+      "id": "news-500c19b0c0d4de56",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
+      "body": "转眼之间，新的一年似乎已近在眼前。近日，“2…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+      "publishedAt": "2026-12-19T15:27:24+00:00"
+    },
+    {
+      "id": "news-976717078839018e",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+      "body": "第七届庐山国际爱情电影周19日晚在江西庐山…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+      "publishedAt": "2026-12-19T14:26:44+00:00"
+    },
+    {
+      "id": "news-7c888309b74fc0a0",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "直播海报：2026广州马拉松赛",
+      "body": "来自体育栏目的一条消息，点击原文查看具体内容。",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml",
+      "publishedAt": "2026-12-19T13:23:46+00:00"
+    },
+    {
+      "id": "news-ec9c3cb09497b7b6",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“画与时变——任伯年绘画艺术展”在辽宁大连开展",
+      "body": "由旅顺博物馆主办，辽宁省博物馆、沈阳故宫博物院和青…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751788.shtml",
+      "publishedAt": "2026-12-19T13:21:54+00:00"
+    },
+    {
+      "id": "news-99ed01adcfbef966",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中国田径协会10公里精英赛将在东极抚远迎新首跑",
+      "body": "12月19日，2027中国田径协会10公里精英赛(…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751772.shtml",
+      "publishedAt": "2026-12-19T13:21:28+00:00"
+    },
+    {
+      "id": "news-8d88841d90d6f19f",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“天桥一号·星空间”揭幕 写字楼里将“长”出18座剧场",
+      "body": "当原创环境式音乐剧《西风》在甲戌庚剧场长风…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751786.shtml",
+      "publishedAt": "2026-12-19T13:21:20+00:00"
+    },
+    {
+      "id": "news-5f2da498b4507c40",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中尼友谊龙舟赛和博克拉国际山地越野赛在尼泊尔举行",
+      "body": "第三届中尼友谊龙舟赛和2026年尼泊尔博克拉国际…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751769.shtml",
+      "publishedAt": "2026-12-19T13:16:34+00:00"
+    },
+    {
+      "id": "news-705cbb118ca7154b",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“中国瓷·世界行”中国当代陶瓷艺术海内外巡展（深圳站）开幕",
+      "body": "“中国瓷·世界行”中国当代陶瓷艺术海内…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751746.shtml",
+      "publishedAt": "2026-12-19T12:28:51+00:00"
+    },
+    {
+      "id": "news-062285a9bcb1d113",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "从取景地到第一出品方：四川电影如何撬动“主控支点”",
+      "body": "近日在成都推介新作《明天，会更好》时，导演陈可…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751750.shtml",
+      "publishedAt": "2026-12-19T12:24:51+00:00"
+    },
+    {
+      "id": "news-e64fa5fe7972ef08",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "喜剧院线电影《功夫烧烤》在深圳沙井金蚝节上启动",
+      "body": "喜剧院线电影《功夫烧烤》启动仪式19日在深圳市宝安…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751752.shtml",
+      "publishedAt": "2026-12-19T12:24:25+00:00"
+    },
     {
       "id": "news-524781ec002ed8f5",
       "type": "news",
@@ -116,32 +259,6 @@
       "publishedAt": "2026-12-19T08:11:39+00:00"
     },
     {
-      "id": "news-d2cdeea1c54daa3a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "深圳设计博物馆正式挂牌 五展齐开呈现多元设计视野",
-      "body": "深圳设计博物馆18日在深圳湾文化广场正式挂牌。作…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
-      "publishedAt": "2026-12-19T07:49:21+00:00"
-    },
-    {
-      "id": "news-ec0de2466e817ff9",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从“慢”开端到质感“钩子” 《卿本红尘却相宜》的红果9.1从哪里来？",
-      "body": "天没亮，新人先从侧门出门；礼…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751591.shtml",
-      "publishedAt": "2026-12-19T07:28:00+00:00"
-    },
-    {
       "id": "news-4666c97ee70d01ac",
       "type": "news",
       "category": "新闻 · 体育",
@@ -168,19 +285,6 @@
       "publishedAt": "2026-12-19T06:06:13+00:00"
     },
     {
-      "id": "news-300443417a3f730a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "八大山人迄今规模最大艺术展亮相上海",
-      "body": "作为迄今为止规模最大的八大山人艺术展，“大音希声：八大山人诞辰…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751562.shtml",
-      "publishedAt": "2026-12-19T05:57:00+00:00"
-    },
-    {
       "id": "news-9653757f3ebd4eeb",
       "type": "news",
       "category": "新闻 · 体育",
@@ -194,19 +298,6 @@
       "publishedAt": "2026-12-19T05:42:03+00:00"
     },
     {
-      "id": "news-8762eb6ae9fe20df",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "斯诺克苏格兰公开赛：中国三人进四强 提前锁定一个决赛名额",
-      "body": "2026斯诺克苏格兰公开赛当地时间12月…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751550.shtml",
-      "publishedAt": "2026-12-19T05:38:49+00:00"
-    },
-    {
       "id": "news-6328f864fa867ca3",
       "type": "news",
       "category": "新闻 · 生活",
@@ -218,71 +309,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-19/10751548.shtml",
       "publishedAt": "2026-12-19T05:32:09+00:00"
-    },
-    {
-      "id": "news-6741f263a9f64513",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛楚雄站开幕",
-      "body": "2026年“环云南”国际公…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751527.shtml",
-      "publishedAt": "2026-12-19T04:03:07+00:00"
-    },
-    {
-      "id": "news-02638624b7abde47",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026黄埔马拉松12月27日鸣枪开跑",
-      "body": "2026黄埔马拉松(简称“赛事”)新闻发布会18日在广州举…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751525.shtml",
-      "publishedAt": "2026-12-19T04:01:57+00:00"
-    },
-    {
-      "id": "news-9dca893bdc0e172a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "第30届福建省摄影展在福清举行 展出241件作品",
-      "body": "由福建省文学艺术界联合会、福建省摄影家协会、福州…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751520.shtml",
-      "publishedAt": "2026-12-19T03:58:19+00:00"
-    },
-    {
-      "id": "news-f94b0a436ed12fc3",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "新编赣剧《黄庭坚》南昌首演 千年文人风骨激荡舞台",
-      "body": "12月18日晚，江西省赣剧院大剧场被掌声与喝彩点…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751515.shtml",
-      "publishedAt": "2026-12-19T03:54:09+00:00"
-    },
-    {
-      "id": "news-d878cb6f79b37562",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "第五届中国设计大展及公共艺术专题展在杭州启幕",
-      "body": "第五届中国设计大展及公共艺术专题展于18日在杭州启幕…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-19/10751495.shtml",
-      "publishedAt": "2026-12-19T03:00:19+00:00"
     },
     {
       "id": "news-0f9693354f6fce62",
@@ -309,19 +335,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
       "publishedAt": "2026-12-18T16:00:56+00:00"
-    },
-    {
-      "id": "news-3f2e80352705d115",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“冰雪绘丹青”哈尔滨优秀美术作品展开幕",
-      "body": "12月18日，由哈尔滨市文学艺术界联合会主办的“美术里的新…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
-      "publishedAt": "2026-12-18T13:54:20+00:00"
     },
     {
       "id": "news-07a98ae5d62fc14f",
@@ -452,19 +465,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750092.shtml",
       "publishedAt": "2026-12-17T00:00:03+00:00"
-    },
-    {
-      "id": "news-c9a6f803fce64154",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
-      "body": "冬天，各种保暖衣物五花八门，其中羊毛衫成为了很…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-17/10750080.shtml",
-      "publishedAt": "2026-12-16T23:42:20+00:00"
     }
   ]
 }
