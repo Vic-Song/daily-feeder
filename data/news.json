@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T12:21:38.947208+00:00",
+  "generatedAt": "2026-12-20T21:38:29.708959+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,58 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-a843ad7f17a67a66",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+      "body": "《莲成一家》横琴巡演音乐会社区专场19日走进…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+      "publishedAt": "2026-12-20T13:10:18+00:00"
+    },
+    {
+      "id": "news-b76aff8d8997abbe",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
+      "body": "由清华大学美术学院、清华大学艺术博物馆、文物…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
+      "publishedAt": "2026-12-20T13:04:54+00:00"
+    },
+    {
+      "id": "news-7e7aa494df151ba5",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
+      "body": "第三届京津冀东盟学生“我与中国”中…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+      "publishedAt": "2026-12-20T12:38:40+00:00"
+    },
+    {
+      "id": "news-8e9e5226a6638b0d",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
+      "body": "12月20日，2026年第三届江布拉克冰原雪地徒步大…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+      "publishedAt": "2026-12-20T12:38:14+00:00"
+    },
     {
       "id": "news-85f8530035e67d8e",
       "type": "news",
@@ -246,32 +298,6 @@
       "publishedAt": "2026-12-20T06:03:31+00:00"
     },
     {
-      "id": "news-4dcb1f8cde5b0b9e",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "斯诺克苏格兰公开赛：中国球手会师决赛",
-      "body": "2026斯诺克苏格兰公开赛当地时间12月19日在爱丁堡展开半…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-20/10751939.shtml",
-      "publishedAt": "2026-12-20T06:03:01+00:00"
-    },
-    {
-      "id": "news-b5db5e9aa0565253",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "第三届芙蓉文学双年榜揭晓 20部作品书写时代变迁与人间冷暖",
-      "body": "第三届芙蓉文学双年榜·芙蓉文学盛典19…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10751932.shtml",
-      "publishedAt": "2026-12-20T05:56:49+00:00"
-    },
-    {
       "id": "news-1ef21f32539b5184",
       "type": "news",
       "category": "新闻 · 教育",
@@ -283,32 +309,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
       "publishedAt": "2026-12-20T05:24:57+00:00"
-    },
-    {
-      "id": "news-ce648b5280fa9aaf",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中国网络视听扬帆出海，赢得全球观众喜爱",
-      "body": "中国新闻社19日在北京举办“国是论坛：2026年会”。国家…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10751912.shtml",
-      "publishedAt": "2026-12-20T04:48:03+00:00"
-    },
-    {
-      "id": "news-c56c7c238344605b",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "入境游客实现“双破百” 重庆武隆打造世界知名旅游目的地",
-      "body": "19日晚，重庆武隆入境游客“双破百”颁奖签…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-20/10751910.shtml",
-      "publishedAt": "2026-12-20T04:46:07+00:00"
     },
     {
       "id": "news-c4095d6f4ca27428",
