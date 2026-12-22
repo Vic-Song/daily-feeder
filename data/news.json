@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T14:05:29.796131+00:00",
+  "generatedAt": "2026-12-22T23:10:00.257285+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,162 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-7fe8fd22a291487f",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
+      "body": "21日，“立春除夕春节三连下次在2084年…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
+      "publishedAt": "2026-12-22T14:34:43+00:00"
+    },
+    {
+      "id": "news-2f41d50cede06ecd",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "只把童星当摇钱树，还会长出更多“荣某某”",
+      "body": "童星荣梓杉的“翻车”持续引发热议。日前，北京昌平警方发布…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml",
+      "publishedAt": "2026-12-22T14:33:39+00:00"
+    },
+    {
+      "id": "news-2f32be56f168f5fc",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年AAmA当代艺术展在浙江宁波启幕",
+      "body": "12月22日，2026年AAmA当代艺术展在浙江宁波天…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753136.shtml",
+      "publishedAt": "2026-12-22T14:18:16+00:00"
+    },
+    {
+      "id": "news-f83b7bd007e74555",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛保山站举行",
+      "body": "2026年“环云南”国际…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753158.shtml",
+      "publishedAt": "2026-12-22T14:17:32+00:00"
+    },
+    {
+      "id": "news-813446748941f1f7",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“新天工开物”发布：中国团队合成两款蛋白产业化应用获重要突破",
+      "body": "作为中国科协主办的科技成就教育品牌，…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-22/10753146.shtml",
+      "publishedAt": "2026-12-22T14:15:58+00:00"
+    },
+    {
+      "id": "news-26d57747e2d2ed71",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "5省23支篮球队齐聚怒江大峡谷 体育为媒促“三交”",
+      "body": "21日晚，2026年“民族团结杯”怒江大峡谷篮…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753145.shtml",
+      "publishedAt": "2026-12-22T14:15:24+00:00"
+    },
+    {
+      "id": "news-1f7490f351165c57",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "百年张园以“海派新春游园会”打开摩登年味",
+      "body": "22日晚间，百年张园被闪闪灯光点亮，“灯火中国·丰盛张园…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753134.shtml",
+      "publishedAt": "2026-12-22T14:14:50+00:00"
+    },
+    {
+      "id": "news-d882b98dd5bc33c5",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "以龙门石窟为范本 河南加大石窟寺保护力度",
+      "body": "12月22日，《河南省龙门石窟保护条例》(以下简称《条例…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753154.shtml",
+      "publishedAt": "2026-12-22T14:14:04+00:00"
+    },
+    {
+      "id": "news-aea9997867c57ae3",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "《中国留学发展报告（2026）》蓝皮书发布",
+      "body": "《中国留学发展报告(2026)》蓝皮书新书发布会22日…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-22/10753160.shtml",
+      "publishedAt": "2026-12-22T14:12:41+00:00"
+    },
+    {
+      "id": "news-7346d409da98b2c8",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "第五届“邵武是个好地方”严羽诗歌会活动举行",
+      "body": "第五届“邵武是个好地方”严羽诗歌会活动日前在福建邵武举…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753128.shtml",
+      "publishedAt": "2026-12-22T14:09:39+00:00"
+    },
+    {
+      "id": "news-4bc08185c68732eb",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026届清华毕业生赴西藏、青海、新疆就业人数同比增长24%",
+      "body": "记者22日从清华大学获悉，2026届…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-22/10753127.shtml",
+      "publishedAt": "2026-12-22T14:08:47+00:00"
+    },
+    {
+      "id": "news-c61f40e59f386eca",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2027年U17女足亚洲杯分组出炉：中国与韩国、印度、中国台北同组",
+      "body": "2027年U17女足亚洲杯小组…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753170.shtml",
+      "publishedAt": "2026-12-22T14:03:55+00:00"
+    },
     {
       "id": "news-006f35974cc836c1",
       "type": "news",
@@ -129,32 +285,6 @@
       "publishedAt": "2026-12-22T12:15:48+00:00"
     },
     {
-      "id": "news-470afeeb1d6a4068",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "（文化新纪行）新疆“文物医生”：巧手“医”千年文物 匠心续丝路文脉",
-      "body": "题：新疆“文物医生”：巧手“医…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753088.shtml",
-      "publishedAt": "2026-12-22T12:04:37+00:00"
-    },
-    {
-      "id": "news-73c8f12814192d31",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "近400件（套）回归中国文物在北京展出",
-      "body": "“万里同归——新时代文物追索返还成果展”22日在中国国家博…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753021.shtml",
-      "publishedAt": "2026-12-22T11:51:47+00:00"
-    },
-    {
       "id": "news-dcdcea095da433e0",
       "type": "news",
       "category": "新闻 · 体育",
@@ -194,19 +324,6 @@
       "publishedAt": "2026-12-22T08:03:28+00:00"
     },
     {
-      "id": "news-271bb1dffbbe5d4f",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "170余件珍贵文物亮相沈阳展现辽宁历史文脉",
-      "body": "“三阳开泰——从襄平到盛京”展览22日正在沈阳博物馆展…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10752921.shtml",
-      "publishedAt": "2026-12-22T07:46:21+00:00"
-    },
-    {
       "id": "news-9768258d237994a5",
       "type": "news",
       "category": "新闻 · 体育",
@@ -218,45 +335,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10752896.shtml",
       "publishedAt": "2026-12-22T07:20:20+00:00"
-    },
-    {
-      "id": "news-407d49991b6b25ba",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "徐悲鸿收藏与艺术展启幕 《八十七神仙卷》时隔八年再次展出",
-      "body": "“徐悲鸿说，第一眼看到《八十七神仙卷》时…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10752888.shtml",
-      "publishedAt": "2026-12-22T06:46:52+00:00"
-    },
-    {
-      "id": "news-dc69aeed707df6c8",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "赴一座城 学一门艺：走，来一场非遗手作体验游",
-      "body": "【观察】",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10752885.shtml",
-      "publishedAt": "2026-12-22T06:42:41+00:00"
-    },
-    {
-      "id": "news-a17fd23c8ae10b11",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "改编自1947年同名电影 话剧《假凤虚凰》在沪首演",
-      "body": "作为第十二届上海国际喜剧节参演剧目，改编自19…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10752855.shtml",
-      "publishedAt": "2026-12-22T05:52:38+00:00"
     },
     {
       "id": "news-115f182eafd162e8",
@@ -337,19 +415,6 @@
       "publishedAt": "2026-12-21T14:25:40+00:00"
     },
     {
-      "id": "news-966538756fcbbc6f",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "吉林大学发布冰雪文化新书 推进冰雪运动普及",
-      "body": "《向寒而生》新书发布会暨吉林大学冰雪运动微专业开课仪式…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-21/10752580.shtml",
-      "publishedAt": "2026-12-21T14:20:13+00:00"
-    },
-    {
       "id": "news-e8c21be248412d3e",
       "type": "news",
       "category": "新闻 · 生活",
@@ -376,45 +441,6 @@
       "publishedAt": "2026-12-21T14:02:54+00:00"
     },
     {
-      "id": "news-a473891ed43e95b2",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027WTT手册多项更新：新增“康复周退赛权”",
-      "body": "世界乒乓球职业大联盟(WTT)21日发布2027…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-21/10752527.shtml",
-      "publishedAt": "2026-12-21T13:36:05+00:00"
-    },
-    {
-      "id": "news-af1f25f56a37596c",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
-      "body": "清华大学(统计系)—光启技术物理人工智能…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
-      "publishedAt": "2026-12-21T11:43:20+00:00"
-    },
-    {
-      "id": "news-3edda9bf19a1c289",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从西北到榕城 甘肃女乒首获全锦赛女团亚军",
-      "body": "2026年全国乒乓球锦标赛团体赛20日在福州海峡奥林匹克…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-21/10752495.shtml",
-      "publishedAt": "2026-12-21T11:41:47+00:00"
-    },
-    {
       "id": "news-fc6922a5c9e53a6f",
       "type": "news",
       "category": "新闻 · 生活",
@@ -426,32 +452,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-21/10752485.shtml",
       "publishedAt": "2026-12-21T11:39:51+00:00"
-    },
-    {
-      "id": "news-27749e4a2686a0e7",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "深化医工融合 中外高校机构夯实多边合作根基",
-      "body": "“双方可以扩大合作范围，包括从理工科到文科、社科等方面…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-21/10752465.shtml",
-      "publishedAt": "2026-12-21T11:35:27+00:00"
-    },
-    {
-      "id": "news-9c98faf6a3639c7c",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "AI时代 高校艺术人才培养的破题路径",
-      "body": "AI漫剧、AI短剧等新形态不断涌现，人工智能正在改变影视内容…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-21/10752215.shtml",
-      "publishedAt": "2026-12-21T01:46:04+00:00"
     },
     {
       "id": "news-dfbd0b2ecc571339",
@@ -478,19 +478,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-20/10751842.shtml",
       "publishedAt": "2026-12-20T00:52:30+00:00"
-    },
-    {
-      "id": "news-44d63482c7bdc64a",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
-      "body": "2026年接近尾声，公司年会、亲友聚餐接踵而至。",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
-      "publishedAt": "2026-12-19T15:48:03+00:00"
     }
   ]
 }
