@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T23:10:00.257285+00:00",
+  "generatedAt": "2026-12-23T06:03:31.012495+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,110 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-a65ed033a4ab78ad",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "WCBA：陕西榆林天泽女篮84:58再胜贵州三力",
+      "body": "2026-2027赛季中国女子篮球联赛(WCBA…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-23/10753420.shtml",
+      "publishedAt": "2026-12-23T05:45:31+00:00"
+    },
+    {
+      "id": "news-74beaf4dfcb7f5cd",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "面向小学生发布寒假书目 专家学者探讨破解AI时代“阅读难”",
+      "body": "人工智能(AI)时代，知识变得唾手可得…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-23/10753417.shtml",
+      "publishedAt": "2026-12-23T05:37:00+00:00"
+    },
+    {
+      "id": "news-b8a7a5e5e17db8a1",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "马尾船政数字骑行公开赛收官",
+      "body": "图源：中国体育报 本报讯12月20日，纪念福建船政创办160周年·马尾…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-23/10753389.shtml",
+      "publishedAt": "2026-12-23T03:21:58+00:00"
+    },
+    {
+      "id": "news-e8b06338e73526ee",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "上海2027跨年迎新季揭幕 逾600场演出将上演",
+      "body": "2027“在上海定制你的新年”文商旅体展融合启动…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-23/10753359.shtml",
+      "publishedAt": "2026-12-23T03:04:02+00:00"
+    },
+    {
+      "id": "news-5707ae4a2692c8ce",
+      "type": "news",
+      "category": "新闻 · 创意",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "这组数字，藏着西藏冬天的热度丨真相",
+      "body": "雪山湖畔，冬日迎客。随着第九轮 “冬游西藏” 活动持续开展，景…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-23/10753260.shtml",
+      "publishedAt": "2026-12-23T01:51:22+00:00"
+    },
+    {
+      "id": "news-eb1ca5a43ca63571",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "一餐一饭里的中国“侨”味",
+      "body": "一餐一饭里的中国“侨”味(侨界关注)",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-23/10753289.shtml",
+      "publishedAt": "2026-12-23T01:28:36+00:00"
+    },
+    {
+      "id": "news-30dd69a278859305",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "述评：温州博物馆“寻币”圆梦有何深意？",
+      "body": "一句“我们没有，您有吗？欢迎捐赠”，让温州博物馆“永兴当簿…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-23/10753278.shtml",
+      "publishedAt": "2026-12-23T01:25:36+00:00"
+    },
+    {
+      "id": "news-509a2bcc519b89a0",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“三星堆与金沙的宝藏”特展亮相巴黎",
+      "body": "“三星堆与金沙的宝藏——引人入胜的中华文明”特展当地时间22日…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-23/10753238.shtml",
+      "publishedAt": "2026-12-22T23:46:50+00:00"
+    },
     {
       "id": "news-7fe8fd22a291487f",
       "type": "news",
@@ -129,19 +233,6 @@
       "publishedAt": "2026-12-22T14:12:41+00:00"
     },
     {
-      "id": "news-7346d409da98b2c8",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "第五届“邵武是个好地方”严羽诗歌会活动举行",
-      "body": "第五届“邵武是个好地方”严羽诗歌会活动日前在福建邵武举…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753128.shtml",
-      "publishedAt": "2026-12-22T14:09:39+00:00"
-    },
-    {
       "id": "news-4bc08185c68732eb",
       "type": "news",
       "category": "新闻 · 教育",
@@ -194,19 +285,6 @@
       "publishedAt": "2026-12-22T13:25:26+00:00"
     },
     {
-      "id": "news-ae183103216e56ad",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“大文学观”回应时代之问 “21世纪文学之星”助力青年作家成长",
-      "body": "当人工智能介入创作、新媒体重构传播…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753094.shtml",
-      "publishedAt": "2026-12-22T13:21:30+00:00"
-    },
-    {
       "id": "news-08fe2c06d7b7d4d3",
       "type": "news",
       "category": "新闻 · 生活",
@@ -218,45 +296,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-22/10753087.shtml",
       "publishedAt": "2026-12-22T13:17:30+00:00"
-    },
-    {
-      "id": "news-63b2edd445574fe2",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "话剧《最后一间报刊亭》带观众回到纸墨留香的年代",
-      "body": "中国国家话剧院“青年编剧创作扶持计划”第一季原创剧…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753086.shtml",
-      "publishedAt": "2026-12-22T13:08:07+00:00"
-    },
-    {
-      "id": "news-b7fab63232646865",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "水色归乡：无锡籍水彩大家程及 以彩墨架起中西审美之桥",
-      "body": "“彩云流光——程及艺术回顾展”22日在无锡博…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753079.shtml",
-      "publishedAt": "2026-12-22T13:06:29+00:00"
-    },
-    {
-      "id": "news-c66e898fd2cbae87",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "聚焦创作动念与行业变革 董润年等导演制片纵论电影“新方向”",
-      "body": "聚焦创作的起心动念和技术带来的行业变革…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-22/10753074.shtml",
-      "publishedAt": "2026-12-22T12:52:02+00:00"
     },
     {
       "id": "news-2507b05e716bb17b",
@@ -376,19 +415,6 @@
       "publishedAt": "2026-12-21T22:17:55+00:00"
     },
     {
-      "id": "news-a88f826c6debbc31",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从实操较量到智勇对决 广州代表队夺冠广东安全竞赛",
-      "body": "第十三届广东省安全知识竞赛暨粤港澳安全知识竞赛广…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-21/10752567.shtml",
-      "publishedAt": "2026-12-21T14:31:32+00:00"
-    },
-    {
       "id": "news-2f73ecd14ad55faf",
       "type": "news",
       "category": "新闻 · 教育",
@@ -400,19 +426,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-21/10752569.shtml",
       "publishedAt": "2026-12-21T14:30:20+00:00"
-    },
-    {
-      "id": "news-ebda371975379d16",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中国足球发展基金会发布足球公益发展报告（2016—2026）",
-      "body": "中国足球发展基金会成立十周年暨足球公…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-21/10752573.shtml",
-      "publishedAt": "2026-12-21T14:25:40+00:00"
     },
     {
       "id": "news-e8c21be248412d3e",
@@ -452,32 +465,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-21/10752485.shtml",
       "publishedAt": "2026-12-21T11:39:51+00:00"
-    },
-    {
-      "id": "news-dfbd0b2ecc571339",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "北京落叶去哪儿了？园林废弃物的“重生之路”→",
-      "body": "眼下，北京街头和公园的秋色已褪去。据了解，每年北京市…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-20/10751942.shtml",
-      "publishedAt": "2026-12-20T06:03:31+00:00"
-    },
-    {
-      "id": "news-5b7a5b5cdcb69be1",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "手机刷到什么程度，就需要警惕了？",
-      "body": "熬到深夜",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-20/10751842.shtml",
-      "publishedAt": "2026-12-20T00:52:30+00:00"
     }
   ]
 }
