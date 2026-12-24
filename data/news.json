@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T22:59:02.368265+00:00",
+  "generatedAt": "2026-12-24T06:09:19.649235+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,71 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-f3a101b216c26c34",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "孙颖莎连续五年登顶女单年终世界第一",
+      "body": "北京时间12月23日，2026年国际乒联各单项年终世界第一出炉…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
+      "publishedAt": "2026-12-24T05:31:12+00:00"
+    },
+    {
+      "id": "news-377ab83e7e98abb0",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛第17轮：库珀砍下47分率队取胜 辽宁队终结三连败",
+      "body": "2026-2027赛季中国男子篮球…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754018.shtml",
+      "publishedAt": "2026-12-24T03:43:22+00:00"
+    },
+    {
+      "id": "news-37bd7d20015216e6",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "车船接力的每个早晨 重庆山里娃有了“希望专车”",
+      "body": "央广网重庆12月23日消息(记者陈静 朱清 实习记…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10753996.shtml",
+      "publishedAt": "2026-12-24T03:05:19+00:00"
+    },
+    {
+      "id": "news-159e8bb2b5afe4e4",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+      "body": "题：时隔24年再扩军，NBA第31支球队…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
+      "publishedAt": "2026-12-24T02:33:49+00:00"
+    },
+    {
+      "id": "news-057c679c7a3f3b5d",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "职教报考升温，热度中看变化",
+      "body": "中国经济网记者 王跃跃",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
+      "publishedAt": "2026-12-24T01:54:55+00:00"
+    },
     {
       "id": "news-bb7f3f9fb3c56a27",
       "type": "news",
@@ -337,19 +402,6 @@
       "publishedAt": "2026-12-22T14:15:58+00:00"
     },
     {
-      "id": "news-26d57747e2d2ed71",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "5省23支篮球队齐聚怒江大峡谷 体育为媒促“三交”",
-      "body": "21日晚，2026年“民族团结杯”怒江大峡谷篮…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753145.shtml",
-      "publishedAt": "2026-12-22T14:15:24+00:00"
-    },
-    {
       "id": "news-aea9997867c57ae3",
       "type": "news",
       "category": "新闻 · 教育",
@@ -363,45 +415,6 @@
       "publishedAt": "2026-12-22T14:12:41+00:00"
     },
     {
-      "id": "news-4bc08185c68732eb",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026届清华毕业生赴西藏、青海、新疆就业人数同比增长24%",
-      "body": "记者22日从清华大学获悉，2026届…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-22/10753127.shtml",
-      "publishedAt": "2026-12-22T14:08:47+00:00"
-    },
-    {
-      "id": "news-c61f40e59f386eca",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027年U17女足亚洲杯分组出炉：中国与韩国、印度、中国台北同组",
-      "body": "2027年U17女足亚洲杯小组…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753170.shtml",
-      "publishedAt": "2026-12-22T14:03:55+00:00"
-    },
-    {
-      "id": "news-006f35974cc836c1",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "摔拍并对裁判员出言不逊 乒乓球运动员周雨被禁赛1年",
-      "body": "中国乒乓球协会22日公布了关于对周雨等人违反赛…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-22/10753143.shtml",
-      "publishedAt": "2026-12-22T13:46:16+00:00"
-    },
-    {
       "id": "news-08fe2c06d7b7d4d3",
       "type": "news",
       "category": "新闻 · 生活",
@@ -413,19 +426,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-22/10753087.shtml",
       "publishedAt": "2026-12-22T13:17:30+00:00"
-    },
-    {
-      "id": "news-2507b05e716bb17b",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "高层次医学人才如何培养？专家学者在重庆展开讨论",
-      "body": "22日，第十五届医药学学位与研究生教育学术研讨会在…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-22/10753044.shtml",
-      "publishedAt": "2026-12-22T12:16:28+00:00"
     },
     {
       "id": "news-e9cadde35daee1f0",
