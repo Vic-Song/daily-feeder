@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T13:56:19.441922+00:00",
+  "generatedAt": "2026-12-24T22:57:47.152276+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,110 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-fe16a0aad7b32b0a",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026，教育直面重构",
+      "body": "编者按",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+      "publishedAt": "2026-12-24T22:30:52+00:00"
+    },
+    {
+      "id": "news-811666f5c0146567",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "华宵一领衔 原创舞剧《栋梁》将首登国家大剧院舞台",
+      "body": "由韩真、周莉亚担任总编导的全新原创舞剧《栋梁》将…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754422.shtml",
+      "publishedAt": "2026-12-24T14:16:23+00:00"
+    },
+    {
+      "id": "news-6c15fc4da3505ccc",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "88件两岸暨港澳动漫新势力作品在广州集中展出",
+      "body": "“漫睇大湾区 智绘新未来”——海峡两岸暨港澳动漫新势…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754444.shtml",
+      "publishedAt": "2026-12-24T14:15:05+00:00"
+    },
+    {
+      "id": "news-1827b8f6dea41e0b",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "文艺界名家花城共话音乐文化生态建设",
+      "body": "国际钢琴大师刘诗昆、香港中文大学(深圳)音乐学院创院院长叶小纲…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754432.shtml",
+      "publishedAt": "2026-12-24T14:12:21+00:00"
+    },
+    {
+      "id": "news-66fe6e71456a9a04",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
+      "body": "24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡B…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
+      "publishedAt": "2026-12-24T14:01:42+00:00"
+    },
+    {
+      "id": "news-7e6693ac8e17793f",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "人文故事叙温情 徐悲鸿纪念馆推出“意纸喵趣——大师与猫”展览",
+      "body": "徐悲鸿纪念馆“意纸喵趣——大师与猫”…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754374.shtml",
+      "publishedAt": "2026-12-24T13:59:12+00:00"
+    },
+    {
+      "id": "news-91ba616b0d571e0d",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
+      "body": "12月24日至27日，第12届BIG…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
+      "publishedAt": "2026-12-24T13:54:36+00:00"
+    },
+    {
+      "id": "news-7cf9889dee09b5de",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "当代陶瓷与纸本艺术展开幕 呈现林学明跨媒介艺术探索",
+      "body": "“从纸本的笔触到水墨、丙烯等综合材料，再到釉下…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754370.shtml",
+      "publishedAt": "2026-12-24T13:53:16+00:00"
+    },
     {
       "id": "news-1726489cbc4b7f5b",
       "type": "news",
@@ -114,84 +218,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10754322.shtml",
       "publishedAt": "2026-12-24T11:17:48+00:00"
-    },
-    {
-      "id": "news-8e99522e7fd68c8c",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "浙江民革党员接续帮扶 红色山村展新颜",
-      "body": "初冬暖阳落在浙江省丽水市莲都区雅溪镇岱后村中共丽水县委旧址，…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754291.shtml",
-      "publishedAt": "2026-12-24T11:14:08+00:00"
-    },
-    {
-      "id": "news-1e8561b710132648",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "（乡村行·看振兴）画笔生金 吉林桦甸农民画赋能乡村振兴",
-      "body": "题：画笔生金 吉林桦甸农民画赋能乡村振兴",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754251.shtml",
-      "publishedAt": "2026-12-24T10:55:25+00:00"
-    },
-    {
-      "id": "news-a783c352734318dc",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "北京南中轴博物馆群一期公共空间启动建设",
-      "body": "记者今天从北京市丰台区住建委获悉，位于北京市丰台区的南中轴…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754229.shtml",
-      "publishedAt": "2026-12-24T10:54:39+00:00"
-    },
-    {
-      "id": "news-db7ae729c472d0d0",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“以石问渠——灵渠碑拓展”在广西南宁开展",
-      "body": "“以石问渠——灵渠碑拓展”24日在广西博物馆开展。展览展…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754230.shtml",
-      "publishedAt": "2026-12-24T10:48:04+00:00"
-    },
-    {
-      "id": "news-b5e8e7a93a613d62",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "原创舞剧《徐霞客》：在舞台赓续知行求索之力",
-      "body": "四百年前的山河行者，踏过泛黄的游记文本，走上了国家级舞…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754228.shtml",
-      "publishedAt": "2026-12-24T10:46:48+00:00"
-    },
-    {
-      "id": "news-e0c028411ac4fe66",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "何以中国·长城脊梁丨“春风不度”处，汉关正新生",
-      "body": "央广网酒泉12月23日消息(记者魏晋雪 实习记者王…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754212.shtml",
-      "publishedAt": "2026-12-24T09:29:59+00:00"
     },
     {
       "id": "news-194096f6be7fcbcd",
@@ -337,19 +363,6 @@
       "publishedAt": "2026-12-23T14:09:22+00:00"
     },
     {
-      "id": "news-53c6423e31371097",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "蒋林静、王宗源当选世界泳联2026年度最佳跳水运动员",
-      "body": "世界泳联22日宣布，凭借在本赛季跳水世界杯上…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-23/10753752.shtml",
-      "publishedAt": "2026-12-23T13:51:13+00:00"
-    },
-    {
       "id": "news-e21f4200ba71f96c",
       "type": "news",
       "category": "新闻 · 教育",
@@ -402,19 +415,6 @@
       "publishedAt": "2026-12-23T08:47:06+00:00"
     },
     {
-      "id": "news-4a0eb9848762810e",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "上海交通大学团队研发生物信息学大模型FX-Bio-1215上线",
-      "body": "生命科学数据分析与推理正成为人工智…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-23/10753540.shtml",
-      "publishedAt": "2026-12-23T08:14:32+00:00"
-    },
-    {
       "id": "news-5707ae4a2692c8ce",
       "type": "news",
       "category": "新闻 · 创意",
@@ -439,32 +439,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-22/10753087.shtml",
       "publishedAt": "2026-12-22T13:17:30+00:00"
-    },
-    {
-      "id": "news-e9cadde35daee1f0",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "今日冬至 南方实用保暖指南请收好",
-      "body": "中央气象台研判，近日中东部地区大范围低温雨雪冰冻天气过程，为20…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-22/10752658.shtml",
-      "publishedAt": "2026-12-21T22:17:55+00:00"
-    },
-    {
-      "id": "news-e8c21be248412d3e",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "冬至养生不等于大吃大喝 专家：作息运动饮食皆有度",
-      "body": "冬至是二十四节气中第22个节气，也是冬季第四个节…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-21/10752613.shtml",
-      "publishedAt": "2026-12-21T14:05:46+00:00"
     }
   ]
 }
