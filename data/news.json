@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T13:51:04.804039+00:00",
+  "generatedAt": "2026-12-25T22:57:57.612762+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,162 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-eb9eb5a6103c27ec",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+      "body": "2026—2027赛季中国男子冰球职业联赛…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+      "publishedAt": "2026-12-25T22:03:38+00:00"
+    },
+    {
+      "id": "news-2cf59952a2b79461",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+      "body": "2026-2027赛季中国男子篮球职业…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+      "publishedAt": "2026-12-25T16:22:34+00:00"
+    },
+    {
+      "id": "news-0607a6e121f39271",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
+      "body": "世界哪个纬度盛产天然粉雪？世界大学生冬季运动会的冰…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
+      "publishedAt": "2026-12-25T14:28:53+00:00"
+    },
+    {
+      "id": "news-c281905a25b7c748",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
+      "body": "24日，天津外国语大学国…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
+      "publishedAt": "2026-12-25T14:22:09+00:00"
+    },
+    {
+      "id": "news-95e44f071d8d52f6",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "让文化入戏 《家业》主创分享徽墨题材创作经验",
+      "body": "近日，电视剧《家业》接连亮相国剧盛典、2026安徽广…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754982.shtml",
+      "publishedAt": "2026-12-25T14:19:15+00:00"
+    },
+    {
+      "id": "news-0ff7a2879d84514d",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "33部作品在第二届大学生AI影像创作节上获奖",
+      "body": "第二届大学生AI影像创作节颁奖典礼25日在深圳大学举…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754993.shtml",
+      "publishedAt": "2026-12-25T14:17:27+00:00"
+    },
+    {
+      "id": "news-11bd8f12086c5eff",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "258件/套元代文物亮相北京 讲述“马可·波罗眼中的元大都”",
+      "body": "“马可·波罗眼中的元大都——纪念元大…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755028.shtml",
+      "publishedAt": "2026-12-25T14:10:46+00:00"
+    },
+    {
+      "id": "news-b6530d43ecbb5306",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "创刊45周年累计发行超3亿册 《幼儿画报》2027年推出数智刊",
+      "body": "“为童年立心”——《幼儿画报》创刊…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754970.shtml",
+      "publishedAt": "2026-12-25T14:10:10+00:00"
+    },
+    {
+      "id": "news-3fc0fc2821293e63",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“大团小团手拉手” 北京曲剧共建活动走进三所首都高校",
+      "body": "作为“大团小团手拉手——市属文艺院团与首都高…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755016.shtml",
+      "publishedAt": "2026-12-25T14:07:56+00:00"
+    },
+    {
+      "id": "news-117742bb2ab26e8e",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "毕加索油画真迹首次在重庆展出",
+      "body": "《走进毕加索：他如何成为毕加索》展览25日在重庆中国三峡博物馆完成布…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754937.shtml",
+      "publishedAt": "2026-12-25T14:00:51+00:00"
+    },
+    {
+      "id": "news-f61025b3f5293832",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "今天，我们为何要“重识”陶濬宣？",
+      "body": "题：今天，我们为何要“重识”陶濬宣？",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755040.shtml",
+      "publishedAt": "2026-12-25T13:55:31+00:00"
+    },
+    {
+      "id": "news-0a8701b4a0a08753",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "秦始皇兵马俑陶质彩绘文物保护团队获“全国杰出专业技术团队”称号",
+      "body": "记者25日从秦始皇帝陵博物院获悉，…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755053.shtml",
+      "publishedAt": "2026-12-25T13:51:55+00:00"
+    },
     {
       "id": "news-2aba5ef89ac7e18a",
       "type": "news",
@@ -64,19 +220,6 @@
       "publishedAt": "2026-12-25T10:39:27+00:00"
     },
     {
-      "id": "news-b4d501d030a0b276",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
-      "body": "阅文集团24日公布2026网络文学榜样作…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
-      "publishedAt": "2026-12-25T10:39:17+00:00"
-    },
-    {
       "id": "news-843254f08b10a837",
       "type": "news",
       "category": "新闻 · 体育",
@@ -90,32 +233,6 @@
       "publishedAt": "2026-12-25T10:33:14+00:00"
     },
     {
-      "id": "news-2eec5f70de6956a8",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "德语原版音乐剧《爱因斯坦—时间相对论》首秀京城深入天才内心世界",
-      "body": "德语原版音乐剧《爱因斯坦—时间相对…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754859.shtml",
-      "publishedAt": "2026-12-25T10:25:20+00:00"
-    },
-    {
-      "id": "news-dbd2ea0d34adc4b7",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "聚焦文学的海外传播 《人民文学》十语种外文版特展开幕对谈活动举办",
-      "body": "“跨越语言的星群——《人民文学》…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754854.shtml",
-      "publishedAt": "2026-12-25T10:22:04+00:00"
-    },
-    {
       "id": "news-0337fa0449fe053e",
       "type": "news",
       "category": "新闻 · 体育",
@@ -127,32 +244,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754803.shtml",
       "publishedAt": "2026-12-25T08:54:12+00:00"
-    },
-    {
-      "id": "news-57d526e1cb685571",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "全国摄影艺术展览精品展湖南桃江巡展",
-      "body": "第30届全国摄影艺术展览精品展湖南桃江巡展暨“浪漫桃花江·竹乡…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml",
-      "publishedAt": "2026-12-25T08:53:42+00:00"
-    },
-    {
-      "id": "news-037405cc23a0dfab",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "何以中国·长城脊梁|甘肃，缘何承载三代长城？",
-      "body": "来自文化栏目的一条消息，点击原文查看具体内容。",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754823.shtml",
-      "publishedAt": "2026-12-25T08:44:19+00:00"
     },
     {
       "id": "news-7f4294ad42c2ec6d",
@@ -181,45 +272,6 @@
       "publishedAt": "2026-12-25T06:25:12+00:00"
     },
     {
-      "id": "news-f70455242e2fd0f4",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "歌剧《冷月无声》总导演分享创作理念：“去光环化”诠释英雄故事",
-      "body": "“在舞台上塑造人物要‘去光环’，接近…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754660.shtml",
-      "publishedAt": "2026-12-25T03:36:00+00:00"
-    },
-    {
-      "id": "news-afff9e4f6811f93a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "纪念广东汉剧表演艺术家黄桂珠诞辰110周年专场演出举行",
-      "body": "“风骨昭日月——纪念黄桂珠诞辰110周年广…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754640.shtml",
-      "publishedAt": "2026-12-25T03:18:06+00:00"
-    },
-    {
-      "id": "news-f8c4b44e44d23561",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "原创主题沙画亮相世界羽坛赛事 青年沙画艺术家分享创作故事",
-      "body": "以流沙为媒介，勾勒三潭印月、断桥烟雨的江…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754622.shtml",
-      "publishedAt": "2026-12-25T03:17:00+00:00"
-    },
-    {
       "id": "news-7f8fd365ad1704f3",
       "type": "news",
       "category": "新闻 · 体育",
@@ -231,19 +283,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754604.shtml",
       "publishedAt": "2026-12-25T02:45:44+00:00"
-    },
-    {
-      "id": "news-cb34a805f1e569d5",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "超30部经典影片重返大银幕 老电影正被改写成另一种“首映”",
-      "body": "上个月，《海上钢琴师》以4K修复+CI…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754606.shtml",
-      "publishedAt": "2026-12-25T02:35:38+00:00"
     },
     {
       "id": "news-dd9167ca7737a86f",
@@ -311,19 +350,6 @@
       "publishedAt": "2026-12-24T22:30:52+00:00"
     },
     {
-      "id": "news-66fe6e71456a9a04",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年霞台“乡BA”邀请赛在福建霞浦开赛",
-      "body": "24日晚，“篮情霞浦 梦系两岸”2026年霞台“乡B…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
-      "publishedAt": "2026-12-24T14:01:42+00:00"
-    },
-    {
       "id": "news-1726489cbc4b7f5b",
       "type": "news",
       "category": "新闻 · 生活",
@@ -335,19 +361,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-24/10754367.shtml",
       "publishedAt": "2026-12-24T13:30:53+00:00"
-    },
-    {
-      "id": "news-3d06a9800d03d6db",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "吉林推出十项便利措施保障大冬会出入境",
-      "body": "吉林省公安厅出入境管理总队24日介绍，正式推出贯穿落地、停留…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754336.shtml",
-      "publishedAt": "2026-12-24T13:18:34+00:00"
     },
     {
       "id": "news-eb377bed73a2a3d0",
@@ -400,19 +413,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
       "publishedAt": "2026-12-24T01:54:55+00:00"
-    },
-    {
-      "id": "news-945dc73336f89cc8",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
-      "body": "中国高等教育学会设计教育专业委员会2026…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
-      "publishedAt": "2026-12-23T14:19:57+00:00"
     },
     {
       "id": "news-5707ae4a2692c8ce",
