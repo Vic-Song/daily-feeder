@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T06:04:32.306733+00:00",
+  "generatedAt": "2026-12-25T13:51:04.804039+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,175 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-2aba5ef89ac7e18a",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
+      "body": "《曾侯乙建鼓座三维数字化复原》研究成果25日在湖…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755003.shtml",
+      "publishedAt": "2026-12-25T13:02:34+00:00"
+    },
+    {
+      "id": "news-d153c34988eabe68",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "北京地区2027年计划举办17场马拉松",
+      "body": "记者获悉，中国田径协会近日发布2027全国马拉松赛事名录，…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754914.shtml",
+      "publishedAt": "2026-12-25T12:53:33+00:00"
+    },
+    {
+      "id": "news-47642d4e014066c0",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“奥运冠军之城”七台河以冠军IP和多元业态点燃冬日冰雪经济",
+      "body": "25日，“冠军之城·燃动冰雪”七台河市…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754871.shtml",
+      "publishedAt": "2026-12-25T10:59:18+00:00"
+    },
+    {
+      "id": "news-0b5516ea23667ace",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026，中国体育的青春刻度",
+      "body": "岁末之际，回望2026年的中国体育，闪耀国际大赛舞台的年轻选手越来越…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
+      "publishedAt": "2026-12-25T10:39:27+00:00"
+    },
+    {
+      "id": "news-b4d501d030a0b276",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
+      "body": "阅文集团24日公布2026网络文学榜样作…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
+      "publishedAt": "2026-12-25T10:39:17+00:00"
+    },
+    {
+      "id": "news-843254f08b10a837",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "第十届中国金球奖各奖项候选人揭晓",
+      "body": "2026中国职业足球赛事大幕已经落下，而经中国金球奖评委会综合评…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754821.shtml",
+      "publishedAt": "2026-12-25T10:33:14+00:00"
+    },
+    {
+      "id": "news-2eec5f70de6956a8",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "德语原版音乐剧《爱因斯坦—时间相对论》首秀京城深入天才内心世界",
+      "body": "德语原版音乐剧《爱因斯坦—时间相对…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754859.shtml",
+      "publishedAt": "2026-12-25T10:25:20+00:00"
+    },
+    {
+      "id": "news-dbd2ea0d34adc4b7",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "聚焦文学的海外传播 《人民文学》十语种外文版特展开幕对谈活动举办",
+      "body": "“跨越语言的星群——《人民文学》…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754854.shtml",
+      "publishedAt": "2026-12-25T10:22:04+00:00"
+    },
+    {
+      "id": "news-0337fa0449fe053e",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "第45届省港杯足球赛公布赛程 广东队以中甲冠军班底出战",
+      "body": "第45届省港杯足球赛新闻发布会25日在广州…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754803.shtml",
+      "publishedAt": "2026-12-25T08:54:12+00:00"
+    },
+    {
+      "id": "news-57d526e1cb685571",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "全国摄影艺术展览精品展湖南桃江巡展",
+      "body": "第30届全国摄影艺术展览精品展湖南桃江巡展暨“浪漫桃花江·竹乡…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml",
+      "publishedAt": "2026-12-25T08:53:42+00:00"
+    },
+    {
+      "id": "news-037405cc23a0dfab",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "何以中国·长城脊梁|甘肃，缘何承载三代长城？",
+      "body": "来自文化栏目的一条消息，点击原文查看具体内容。",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754823.shtml",
+      "publishedAt": "2026-12-25T08:44:19+00:00"
+    },
+    {
+      "id": "news-7f4294ad42c2ec6d",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026，中国篮球的阵痛与突围",
+      "body": "2026年，中国篮球在阵痛中努力寻找前进的方向。",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754824.shtml",
+      "publishedAt": "2026-12-25T08:28:34+00:00"
+    },
+    {
+      "id": "news-988ecf8160aa4a3d",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "带队冲击世界杯失败的加图索 率拉齐奥捧起意大利超级杯",
+      "body": "走出人生低谷，八个月够不够？",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-25/10754722.shtml",
+      "publishedAt": "2026-12-25T06:25:12+00:00"
+    },
     {
       "id": "news-f70455242e2fd0f4",
       "type": "news",
@@ -142,45 +311,6 @@
       "publishedAt": "2026-12-24T22:30:52+00:00"
     },
     {
-      "id": "news-811666f5c0146567",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "华宵一领衔 原创舞剧《栋梁》将首登国家大剧院舞台",
-      "body": "由韩真、周莉亚担任总编导的全新原创舞剧《栋梁》将…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754422.shtml",
-      "publishedAt": "2026-12-24T14:16:23+00:00"
-    },
-    {
-      "id": "news-6c15fc4da3505ccc",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "88件两岸暨港澳动漫新势力作品在广州集中展出",
-      "body": "“漫睇大湾区 智绘新未来”——海峡两岸暨港澳动漫新势…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754444.shtml",
-      "publishedAt": "2026-12-24T14:15:05+00:00"
-    },
-    {
-      "id": "news-1827b8f6dea41e0b",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "文艺界名家花城共话音乐文化生态建设",
-      "body": "国际钢琴大师刘诗昆、香港中文大学(深圳)音乐学院创院院长叶小纲…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754432.shtml",
-      "publishedAt": "2026-12-24T14:12:21+00:00"
-    },
-    {
       "id": "news-66fe6e71456a9a04",
       "type": "news",
       "category": "新闻 · 体育",
@@ -192,45 +322,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754435.shtml",
       "publishedAt": "2026-12-24T14:01:42+00:00"
-    },
-    {
-      "id": "news-7e6693ac8e17793f",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "人文故事叙温情 徐悲鸿纪念馆推出“意纸喵趣——大师与猫”展览",
-      "body": "徐悲鸿纪念馆“意纸喵趣——大师与猫”…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754374.shtml",
-      "publishedAt": "2026-12-24T13:59:12+00:00"
-    },
-    {
-      "id": "news-91ba616b0d571e0d",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
-      "body": "12月24日至27日，第12届BIG…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
-      "publishedAt": "2026-12-24T13:54:36+00:00"
-    },
-    {
-      "id": "news-7cf9889dee09b5de",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "当代陶瓷与纸本艺术展开幕 呈现林学明跨媒介艺术探索",
-      "body": "“从纸本的笔触到水墨、丙烯等综合材料，再到釉下…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-24/10754370.shtml",
-      "publishedAt": "2026-12-24T13:53:16+00:00"
     },
     {
       "id": "news-1726489cbc4b7f5b",
@@ -259,19 +350,6 @@
       "publishedAt": "2026-12-24T13:18:34+00:00"
     },
     {
-      "id": "news-0831f94429253639",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛怒江站收官",
-      "body": "2026年“环云南”国际…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754307.shtml",
-      "publishedAt": "2026-12-24T12:02:07+00:00"
-    },
-    {
       "id": "news-eb377bed73a2a3d0",
       "type": "news",
       "category": "新闻 · 教育",
@@ -298,58 +376,6 @@
       "publishedAt": "2026-12-24T08:50:03+00:00"
     },
     {
-      "id": "news-339e20a4382b77d0",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
-      "body": "题：从成都到巴黎 一家中国电竞俱乐部何以聚集各…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
-      "publishedAt": "2026-12-24T08:02:32+00:00"
-    },
-    {
-      "id": "news-8f538cdcb8a914d0",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026台湾青年京津冀冰雪季活动在北京开幕",
-      "body": "以“双奥之城 青春之约”为主题的2026台湾青年京津冀…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754096.shtml",
-      "publishedAt": "2026-12-24T07:30:54+00:00"
-    },
-    {
-      "id": "news-f3a101b216c26c34",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "孙颖莎连续五年登顶女单年终世界第一",
-      "body": "北京时间12月23日，2026年国际乒联各单项年终世界第一出炉…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
-      "publishedAt": "2026-12-24T05:31:12+00:00"
-    },
-    {
-      "id": "news-377ab83e7e98abb0",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "CBA常规赛第17轮：库珀砍下47分率队取胜 辽宁队终结三连败",
-      "body": "2026-2027赛季中国男子篮球…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10754018.shtml",
-      "publishedAt": "2026-12-24T03:43:22+00:00"
-    },
-    {
       "id": "news-37bd7d20015216e6",
       "type": "news",
       "category": "新闻 · 教育",
@@ -363,19 +389,6 @@
       "publishedAt": "2026-12-24T03:05:19+00:00"
     },
     {
-      "id": "news-159e8bb2b5afe4e4",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
-      "body": "题：时隔24年再扩军，NBA第31支球队…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
-      "publishedAt": "2026-12-24T02:33:49+00:00"
-    },
-    {
       "id": "news-057c679c7a3f3b5d",
       "type": "news",
       "category": "新闻 · 教育",
@@ -387,19 +400,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
       "publishedAt": "2026-12-24T01:54:55+00:00"
-    },
-    {
-      "id": "news-bb7f3f9fb3c56a27",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
-      "body": "2026-2027赛季中国男子篮球职业联赛…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
-      "publishedAt": "2026-12-23T17:07:24+00:00"
     },
     {
       "id": "news-945dc73336f89cc8",
@@ -426,19 +426,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-23/10753260.shtml",
       "publishedAt": "2026-12-23T01:51:22+00:00"
-    },
-    {
-      "id": "news-08fe2c06d7b7d4d3",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "专家提醒老年人冬季晨练别赶早 泡温泉别贪久",
-      "body": "天没亮就出门晨练、泡温泉一泡就是半个多小时……天津市第…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-22/10753087.shtml",
-      "publishedAt": "2026-12-22T13:17:30+00:00"
     }
   ]
 }
