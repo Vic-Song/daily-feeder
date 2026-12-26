@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T22:57:57.612762+00:00",
+  "generatedAt": "2026-12-26T05:56:12.783220+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,97 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-0110c841685e0cf7",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中西器乐“对话”荒野影像：《听见万物》走进星海音乐厅",
+      "body": "《听见万物》广州场活动25日至27日在星海音…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755201.shtml",
+      "publishedAt": "2026-12-26T05:43:09+00:00"
+    },
+    {
+      "id": "news-cb9af174b68e3848",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
+      "body": "你有没有这样的感觉，有些字看着眼熟，…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+      "publishedAt": "2026-12-26T05:20:07+00:00"
+    },
+    {
+      "id": "news-e472c32a98cca443",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "新编京剧《江州行》在重庆首演 创新呈现“湖广填四川”移民史",
+      "body": "一纸填川诏，千里江州行。25日晚，重庆…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755169.shtml",
+      "publishedAt": "2026-12-26T04:09:07+00:00"
+    },
+    {
+      "id": "news-96fdec21e5bc35f8",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "在泥土上舞动四时烟火 舞剧《生生不息》长沙首演",
+      "body": "12月25日晚，一部以四时节日为脉络，讲述春生夏长…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755156.shtml",
+      "publishedAt": "2026-12-26T03:32:19+00:00"
+    },
+    {
+      "id": "news-bea0ed6e4cd5261a",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "雅韵流芳庆七秩 名家荟萃唱响金陵越音盛宴",
+      "body": "七秩芳华承雅韵。25日晚，《南京市越剧团七十周年巡演》—…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755147.shtml",
+      "publishedAt": "2026-12-26T03:27:32+00:00"
+    },
+    {
+      "id": "news-b837e9759cb109a6",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "宋词为何被称为“大宋流行乐”？",
+      "body": "将宋词称作“大宋流行乐”，会不会流于俗套？24日晚，中南大学人文学…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755132.shtml",
+      "publishedAt": "2026-12-26T02:42:50+00:00"
+    },
+    {
+      "id": "news-afa9ad3d0f6158b2",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "真相来了丨噱头之下漏洞百出 拆解“伪史论”传播套路",
+      "body": "您听说过吗？《本草纲目》里最早记载了怎么喝咖啡…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755133.shtml",
+      "publishedAt": "2026-12-26T02:39:03+00:00"
+    },
     {
       "id": "news-eb9eb5a6103c27ec",
       "type": "news",
@@ -101,84 +192,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755028.shtml",
       "publishedAt": "2026-12-25T14:10:46+00:00"
-    },
-    {
-      "id": "news-b6530d43ecbb5306",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "创刊45周年累计发行超3亿册 《幼儿画报》2027年推出数智刊",
-      "body": "“为童年立心”——《幼儿画报》创刊…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754970.shtml",
-      "publishedAt": "2026-12-25T14:10:10+00:00"
-    },
-    {
-      "id": "news-3fc0fc2821293e63",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“大团小团手拉手” 北京曲剧共建活动走进三所首都高校",
-      "body": "作为“大团小团手拉手——市属文艺院团与首都高…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755016.shtml",
-      "publishedAt": "2026-12-25T14:07:56+00:00"
-    },
-    {
-      "id": "news-117742bb2ab26e8e",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "毕加索油画真迹首次在重庆展出",
-      "body": "《走进毕加索：他如何成为毕加索》展览25日在重庆中国三峡博物馆完成布…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10754937.shtml",
-      "publishedAt": "2026-12-25T14:00:51+00:00"
-    },
-    {
-      "id": "news-f61025b3f5293832",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "今天，我们为何要“重识”陶濬宣？",
-      "body": "题：今天，我们为何要“重识”陶濬宣？",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755040.shtml",
-      "publishedAt": "2026-12-25T13:55:31+00:00"
-    },
-    {
-      "id": "news-0a8701b4a0a08753",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "秦始皇兵马俑陶质彩绘文物保护团队获“全国杰出专业技术团队”称号",
-      "body": "记者25日从秦始皇帝陵博物院获悉，…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755053.shtml",
-      "publishedAt": "2026-12-25T13:51:55+00:00"
-    },
-    {
-      "id": "news-2aba5ef89ac7e18a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "国宝重器“拍CT” 湖北曾侯乙建鼓座研究成果发布",
-      "body": "《曾侯乙建鼓座三维数字化复原》研究成果25日在湖…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-25/10755003.shtml",
-      "publishedAt": "2026-12-25T13:02:34+00:00"
     },
     {
       "id": "news-d153c34988eabe68",
@@ -413,19 +426,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
       "publishedAt": "2026-12-24T01:54:55+00:00"
-    },
-    {
-      "id": "news-5707ae4a2692c8ce",
-      "type": "news",
-      "category": "新闻 · 创意",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "这组数字，藏着西藏冬天的热度丨真相",
-      "body": "雪山湖畔，冬日迎客。随着第九轮 “冬游西藏” 活动持续开展，景…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-23/10753260.shtml",
-      "publishedAt": "2026-12-23T01:51:22+00:00"
     }
   ]
 }
