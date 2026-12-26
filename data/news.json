@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T13:08:45.785123+00:00",
+  "generatedAt": "2026-12-26T21:52:15.928024+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,71 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-a460b559858c0fb2",
+      "type": "news",
+      "category": "新闻 · 创意",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "年底敬自己",
+      "body": "2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+      "publishedAt": "2026-12-26T16:07:30+00:00"
+    },
+    {
+      "id": "news-3fd7060be3874323",
+      "type": "news",
+      "category": "新闻 · 创意",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026热梗考试你能过第二关吗",
+      "body": "网络瞬息万变，热梗留存瞬间。这一年，从萝卜纸巾猫到不烧心，从爱你老…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
+      "publishedAt": "2026-12-26T16:00:06+00:00"
+    },
+    {
+      "id": "news-077b5bab86d5bbb6",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛：山西队终结青岛队四连胜",
+      "body": "12月26日晚，在山西太原进行的2026-2027赛季中国男…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
+      "publishedAt": "2026-12-26T15:14:39+00:00"
+    },
+    {
+      "id": "news-6ef38925cb9ae1b9",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "全国大众冰雪季主会场首次在广东启动",
+      "body": "以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众冰雪季主会…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+      "publishedAt": "2026-12-26T13:25:48+00:00"
+    },
+    {
+      "id": "news-c6085efe6e8bd21c",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
+      "body": "山东济南立足“千泉之城”独特禀赋，以泉水文化…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
+      "publishedAt": "2026-12-26T13:02:50+00:00"
+    },
     {
       "id": "news-567dad15f4e0519b",
       "type": "news",
@@ -116,32 +181,6 @@
       "publishedAt": "2026-12-26T08:50:17+00:00"
     },
     {
-      "id": "news-741509db0ff732a3",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "冰雪耀湾区 第十三届全国大众冰雪季在深圳启动",
-      "body": "以“冰雪耀湾区 一起向未来”为主题的第十三届全国大众…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755247.shtml",
-      "publishedAt": "2026-12-26T08:20:37+00:00"
-    },
-    {
-      "id": "news-e0bcd79ca0618c6a",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "重庆市第三届青少年无人机大赛启幕 千余名青少年逐梦蓝天",
-      "body": "26日，重庆市第三届青少年无人机大赛暨青少…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755239.shtml",
-      "publishedAt": "2026-12-26T08:16:22+00:00"
-    },
-    {
       "id": "news-ac50bd137efd4f46",
       "type": "news",
       "category": "新闻 · 文化",
@@ -153,19 +192,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-26/10755235.shtml",
       "publishedAt": "2026-12-26T07:33:00+00:00"
-    },
-    {
-      "id": "news-8e54fa8afef1c721",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年中国无人机竞速联赛成都站开赛 300余名飞手同台竞速",
-      "body": "2026年中国无人机竞速联赛(简称…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755229.shtml",
-      "publishedAt": "2026-12-26T07:17:57+00:00"
     },
     {
       "id": "news-d875ca71530d8a31",
