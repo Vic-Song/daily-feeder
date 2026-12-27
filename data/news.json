@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T13:21:48.283912+00:00",
+  "generatedAt": "2026-12-27T22:18:37.856893+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -413,19 +413,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
       "publishedAt": "2026-12-24T22:30:52+00:00"
-    },
-    {
-      "id": "news-1726489cbc4b7f5b",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "冬季老人为何会浑身酸痛？专家：或与天气日照减少、户外运动不足有关",
-      "body": "上海近期阴雨不断，不少老人出现浑…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-24/10754367.shtml",
-      "publishedAt": "2026-12-24T13:30:53+00:00"
     }
   ]
 }
