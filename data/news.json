@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T22:30:10.728243+00:00",
+  "generatedAt": "2026-12-29T07:11:58.551734+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,175 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-46f0c57a6dae9859",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
+      "body": "华南农业大学28日成立岭南茶学院。该学院将依托华…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
+      "publishedAt": "2026-12-29T06:54:36+00:00"
+    },
+    {
+      "id": "news-9fd35b9126ae1512",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "商路通四海 文脉贯古今——从《广州风云》说开去",
+      "body": "若要从一座城写中国与世界的交往，从何落笔？看近日播…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756561.shtml",
+      "publishedAt": "2026-12-29T06:52:00+00:00"
+    },
+    {
+      "id": "news-ffeb60ff2cd0bbbf",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "全国全民健身大赛职工匹克球赛总决赛广州举行",
+      "body": "记者29日从赛事组委会获悉，近日，历经全国15个分站赛…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756556.shtml",
+      "publishedAt": "2026-12-29T06:49:24+00:00"
+    },
+    {
+      "id": "news-e30cf86733959952",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“千万别穿珊瑚绒睡衣做饭”， 冲上热搜",
+      "body": "近日，话题“千万别穿珊瑚绒睡衣做饭了”登上热搜，引发网友热…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756510.shtml",
+      "publishedAt": "2026-12-29T05:33:09+00:00"
+    },
+    {
+      "id": "news-e89d98cce812d952",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "大看台｜“城超”：“成”在何处，“超”向何方",
+      "body": "新华社北京12月27日电(记者林德韧、黄浩然)202…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
+      "publishedAt": "2026-12-29T04:00:19+00:00"
+    },
+    {
+      "id": "news-6a1f224dbb8bea91",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2027年日历为何与2021年“一模一样”？",
+      "body": "元旦临近，有网友发现：2027年的公历日期、星期排布…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756486.shtml",
+      "publishedAt": "2026-12-29T03:56:57+00:00"
+    },
+    {
+      "id": "news-06c05141e80b44e0",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行",
+      "body": "2026赛季中国足球女子职业联赛颁奖典礼28日…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756449.shtml",
+      "publishedAt": "2026-12-29T02:46:22+00:00"
+    },
+    {
+      "id": "news-bc6f01e96f2673c0",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "明明吃着不咸，盐却超标了？这些食物都是藏盐大户，很多人天天在吃",
+      "body": "在日常生活中，人们往往习惯通过食物…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756403.shtml",
+      "publishedAt": "2026-12-29T01:52:29+00:00"
+    },
+    {
+      "id": "news-e867599fedab19d8",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛：山西队主场31分大胜福建队",
+      "body": "12月28日，在山西太原进行的2026-2027赛季中国…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
+      "publishedAt": "2026-12-29T01:28:13+00:00"
+    },
+    {
+      "id": "news-da8ae63708d60d9d",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“百戏迎春”贺岁演出季在北京启幕 南北好戏将轮番登场",
+      "body": "“百戏迎春”贺岁演出季27日在位于北京丰台的…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756378.shtml",
+      "publishedAt": "2026-12-29T01:17:25+00:00"
+    },
+    {
+      "id": "news-75f635495a8c1868",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "雷挺婕获得2026女子快棋世界冠军",
+      "body": "当地时间12月28日，2026国际棋联快棋和超快棋世锦赛在土耳…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
+      "publishedAt": "2026-12-29T00:35:26+00:00"
+    },
+    {
+      "id": "news-bba6f4c433437170",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "别点！这种类型的“年度报告”，可能有风险",
+      "body": "来自生活栏目的一条消息，点击原文查看具体内容。",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
+      "publishedAt": "2026-12-28T23:52:01+00:00"
+    },
+    {
+      "id": "news-721dca69d0d74b72",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "一颗“小豆子”，凭啥硬控年轻人",
+      "body": "一颗“小豆子”，凭啥硬控年轻人",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
+      "publishedAt": "2026-12-28T23:45:17+00:00"
+    },
     {
       "id": "news-e2d03927ab5d9ca7",
       "type": "news",
@@ -168,32 +337,6 @@
       "publishedAt": "2026-12-28T10:23:46+00:00"
     },
     {
-      "id": "news-9e1cee20adcf8f0b",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "以精美影音再讲经典故事 《林冲：风雪山神庙》北京首映礼举办",
-      "body": "追光动画电影《林冲：风雪山神庙》日前在…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-28/10756108.shtml",
-      "publishedAt": "2026-12-28T09:39:59+00:00"
-    },
-    {
-      "id": "news-b9fab7fdacf102fb",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
-      "body": "28日，“潮声——徐义绘画作品展”在北京宋…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
-      "publishedAt": "2026-12-28T09:32:45+00:00"
-    },
-    {
       "id": "news-48f3dbbdafb28cc8",
       "type": "news",
       "category": "新闻 · 生活",
@@ -220,58 +363,6 @@
       "publishedAt": "2026-12-28T07:37:08+00:00"
     },
     {
-      "id": "news-2c51c2e1280dfece",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "黑龙江跳绳小将全国锦标赛揽“两金”",
-      "body": "黑龙江省跳绳运动协会28日发布消息，2026年全国跳绳锦标赛2…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755959.shtml",
-      "publishedAt": "2026-12-28T06:27:17+00:00"
-    },
-    {
-      "id": "news-c6cba595f9b7c649",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "用油画笔触绘东方写意 画家杨静代表作亮相中国美术馆",
-      "body": "“适情雅意——杨静美术作品展”正在中国美术馆展…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-28/10755950.shtml",
-      "publishedAt": "2026-12-28T06:18:43+00:00"
-    },
-    {
-      "id": "news-af20867c6d04bda3",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年北京TOP游泳国际公开赛收官",
-      "body": "历经四个比赛日的角逐，2026年北京TOP游泳国际公开赛于…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755948.shtml",
-      "publishedAt": "2026-12-28T06:09:12+00:00"
-    },
-    {
-      "id": "news-7b1c27204f4bd992",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
-      "body": "2026海南“村VA”东南亚邀请赛27日…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
-      "publishedAt": "2026-12-28T03:59:12+00:00"
-    },
-    {
       "id": "news-252e1cfd398b24ee",
       "type": "news",
       "category": "新闻 · 教育",
@@ -283,19 +374,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-28/10755849.shtml",
       "publishedAt": "2026-12-28T03:07:29+00:00"
-    },
-    {
-      "id": "news-fcec03d3a14f818d",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军",
-      "body": "2026年中国台球俱乐部职业联…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755844.shtml",
-      "publishedAt": "2026-12-28T02:56:40+00:00"
     },
     {
       "id": "news-6027488a74169419",
@@ -350,19 +428,6 @@
       "publishedAt": "2026-12-27T23:32:27+00:00"
     },
     {
-      "id": "news-a503bc18d195047c",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "CBA一周综述：北京、浙江连胜 上海遇挑战",
-      "body": "2026-2027赛季中国男子篮球职业联赛(CBA)本…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755721.shtml",
-      "publishedAt": "2026-12-27T23:25:04+00:00"
-    },
-    {
       "id": "news-2fa260aa5dd51d01",
       "type": "news",
       "category": "新闻 · 生活",
@@ -413,19 +478,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
       "publishedAt": "2026-12-26T16:00:06+00:00"
-    },
-    {
-      "id": "news-cb9af174b68e3848",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
-      "body": "你有没有这样的感觉，有些字看着眼熟，…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
-      "publishedAt": "2026-12-26T05:20:07+00:00"
     }
   ]
 }
