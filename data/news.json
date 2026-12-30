@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T19:59:15.038621+00:00",
+  "generatedAt": "2026-12-30T06:33:33.664385+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,97 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-197f26c52c65e2b1",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "项飙：不给鸡汤，给鸡肉",
+      "body": "中国新闻周刊记者：徐鹏远",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757179.shtml",
+      "publishedAt": "2026-12-30T04:58:15+00:00"
+    },
+    {
+      "id": "news-12c0537d8de9d435",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "何以中国·纹样里的中国｜第八集：《纹连山河 多彩绘黔章》",
+      "body": "【开栏语】",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757096.shtml",
+      "publishedAt": "2026-12-30T03:44:45+00:00"
+    },
+    {
+      "id": "news-c3361728b6af225e",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“斯宝兼美：三国至隋唐宝玉石器”展在杭启幕",
+      "body": "12月29日，中华玉文化中心第九届年会暨“斯宝兼美：三…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757117.shtml",
+      "publishedAt": "2026-12-30T03:21:01+00:00"
+    },
+    {
+      "id": "news-913669febadf2fae",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2027年面向港澳台招收研究生工作将于近期启动 国台办介绍情况",
+      "body": "12月30日，国务院台办举行例行新…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-30/10757093.shtml",
+      "publishedAt": "2026-12-30T02:55:43+00:00"
+    },
+    {
+      "id": "news-84b28f90bce17d75",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "收获省钱与寻宝的双重快乐 二手消费融入年轻人日常",
+      "body": "收获省钱与寻宝的双重快乐",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757058.shtml",
+      "publishedAt": "2026-12-30T02:19:25+00:00"
+    },
+    {
+      "id": "news-0441de62baa082c8",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "这些年度文化类热词，你了解多少？",
+      "body": "这些年度文化类热词你了解多少",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757007.shtml",
+      "publishedAt": "2026-12-30T01:23:08+00:00"
+    },
+    {
+      "id": "news-c56ea9af14284bda",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "国家高等教育智慧教育平台2.0正式发布",
+      "body": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+      "publishedAt": "2026-12-29T23:26:22+00:00"
+    },
     {
       "id": "news-05b892bc6cfd7085",
       "type": "news",
@@ -90,45 +181,6 @@
       "publishedAt": "2026-12-29T09:44:23+00:00"
     },
     {
-      "id": "news-efb7d606812c2fa5",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "盐城戏为何接连登上国家舞台：好作品是“养”出来的",
-      "body": "2025年12月30日，淮剧小戏《赶脚》亮相20…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756738.shtml",
-      "publishedAt": "2026-12-29T09:36:28+00:00"
-    },
-    {
-      "id": "news-73bd0cbd5a41859f",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "19国艺术家作品荟萃第四届济南国际双年展",
-      "body": "第四届济南国际双年展12月29日在山东美术馆、济南市美术…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756742.shtml",
-      "publishedAt": "2026-12-29T09:35:16+00:00"
-    },
-    {
-      "id": "news-a4c3dd93325c6d41",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "文化观察：AI时代，如何让世界听懂中国故事？",
-      "body": "12月28日，“中国故事”AI影创产业高峰对话在杭州…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756722.shtml",
-      "publishedAt": "2026-12-29T09:06:28+00:00"
-    },
-    {
       "id": "news-b61f63b6d773fbab",
       "type": "news",
       "category": "新闻 · 体育",
@@ -142,19 +194,6 @@
       "publishedAt": "2026-12-29T08:57:38+00:00"
     },
     {
-      "id": "news-dd00fe5b2986db7a",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从大漠孤烟到灯火胡杨 《垦荒》写下几代兵团人的史诗",
-      "body": "长篇小说《垦荒》作品研讨会日前在京举行。小说书…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756706.shtml",
-      "publishedAt": "2026-12-29T08:55:08+00:00"
-    },
-    {
       "id": "news-48bc237b02a6b342",
       "type": "news",
       "category": "新闻 · 体育",
@@ -166,6 +205,19 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756642.shtml",
       "publishedAt": "2026-12-29T08:09:57+00:00"
+    },
+    {
+      "id": "news-c77a486c25d7347a",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "复旦大学虹桥医学创新园区开工 一期工程将在2030年底初步建成",
+      "body": "复旦大学虹桥医学创新园区(下称：虹…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-29/10756587.shtml",
+      "publishedAt": "2026-12-29T07:30:06+00:00"
     },
     {
       "id": "news-394bdc8a69ccd8cd",
@@ -192,19 +244,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
       "publishedAt": "2026-12-29T06:54:36+00:00"
-    },
-    {
-      "id": "news-9fd35b9126ae1512",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "商路通四海 文脉贯古今——从《广州风云》说开去",
-      "body": "若要从一座城写中国与世界的交往，从何落笔？看近日播…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-29/10756561.shtml",
-      "publishedAt": "2026-12-29T06:52:00+00:00"
     },
     {
       "id": "news-ffeb60ff2cd0bbbf",
@@ -439,32 +478,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
       "publishedAt": "2026-12-27T23:32:27+00:00"
-    },
-    {
-      "id": "news-2fa260aa5dd51d01",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "钙含量超牛奶 这种菜被称为“天然消炎药”",
-      "body": "距离2027年",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-27/10755508.shtml",
-      "publishedAt": "2026-12-27T03:35:17+00:00"
-    },
-    {
-      "id": "news-f6590c3fa27fc5cf",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "暖身不“玩火” 冬季取暖这些坑一定要避开",
-      "body": "一条电热毯用了近十年，一台新电暖器开机 20 分钟就冒烟…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-27/10755447.shtml",
-      "publishedAt": "2026-12-27T00:51:55+00:00"
     }
   ]
 }
