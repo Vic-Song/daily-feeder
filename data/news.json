@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T23:41:24.018224+00:00",
+  "generatedAt": "2026-12-31T06:26:07.756991+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,136 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-d7153df4b23edbf8",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "话剧《较量》探班：张歆艺、耿乐同台演绎人心深处的交锋",
+      "body": "中国国家话剧院原创话剧《较量》12月30日在…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10757854.shtml",
+      "publishedAt": "2026-12-31T05:32:14+00:00"
+    },
+    {
+      "id": "news-a15603a81430bc57",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "CBA常规赛第20轮：北京队客场胜广州队 豪取十连胜",
+      "body": "2026-2027赛季中国男子篮球职业联赛(…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-31/10757805.shtml",
+      "publishedAt": "2026-12-31T03:29:54+00:00"
+    },
+    {
+      "id": "news-d1ebaba2f7686faf",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "科学认识沐浴油 理性看待“以油养肤”",
+      "body": "每到冬季，脸上明明还在冒油，为什么小腿却干得起皮掉屑？植物油…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-31/10757810.shtml",
+      "publishedAt": "2026-12-31T03:29:12+00:00"
+    },
+    {
+      "id": "news-9c3d63bfe7d969af",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "云南发布2027年赛事“全年赛历” 四季山河皆为赛场",
+      "body": "“体育之于云南，不仅是强身健体的民生工程，更…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-31/10757796.shtml",
+      "publishedAt": "2026-12-31T03:15:43+00:00"
+    },
+    {
+      "id": "news-40024c0e018e93f6",
+      "type": "news",
+      "category": "新闻 · 生活",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "家中霉菌或诱发肺炎 这些高发区域要重点防范",
+      "body": "健康中国丨家中霉菌或诱发肺炎 这些高发区域要重点防范",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-31/10757789.shtml",
+      "publishedAt": "2026-12-31T03:09:25+00:00"
+    },
+    {
+      "id": "news-c4c4a39ab877bd60",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "郑庆华任北京理工大学党委书记",
+      "body": "据“北京理工大学”微信公众号消息，日前，中央批准：郑庆华同志任北京理…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-31/10757760.shtml",
+      "publishedAt": "2026-12-31T02:56:10+00:00"
+    },
+    {
+      "id": "news-b0d9e9c7edab4863",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "“兴”当选2027年“新年甲骨文字”",
+      "body": "2027年“新年甲骨文字”揭晓盛典2026年12月30日晚间…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10757774.shtml",
+      "publishedAt": "2026-12-31T02:55:12+00:00"
+    },
+    {
+      "id": "news-6369e5605a26d303",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "诚品书店苏州发布2026年度阅读观察",
+      "body": "据诚品书店苏州30日消息，书店已于近期发布了2026年度阅读…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10757697.shtml",
+      "publishedAt": "2026-12-31T02:41:45+00:00"
+    },
+    {
+      "id": "news-e7dfa83c7a17c18d",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "元旦去哪儿玩？来一趟说走就走的冰雪跨年之旅",
+      "body": "元旦大家都打算去哪玩？大数据给了我们答案。出游人数预计…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10757674.shtml",
+      "publishedAt": "2026-12-31T01:11:36+00:00"
+    },
+    {
+      "id": "news-e3db7e9b322935f4",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "老剧老片为何总有新看头？——“影视考古”热观察",
+      "body": "老剧老片为何总有新看头(深观察)",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10757648.shtml",
+      "publishedAt": "2026-12-31T00:09:12+00:00"
+    },
     {
       "id": "news-f522a3611e5742fd",
       "type": "news",
@@ -61,7 +191,7 @@
       "note": "新闻标题与导语节选 · 完整语境请见原文。",
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757574.shtml",
-      "publishedAt": "2026-12-30T14:11:10+00:00"
+      "publishedAt": "2026-12-30T14:11:26+00:00"
     },
     {
       "id": "news-3bb56b22a8bf0f37",
@@ -114,71 +244,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757405.shtml",
       "publishedAt": "2026-12-30T09:24:54+00:00"
-    },
-    {
-      "id": "news-282bb1607822a8ac",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "逾千件摄影作品亮相第八届深圳国际摄影大展",
-      "body": "第八届深圳国际摄影大展30日在深圳华侨城创意文化园开幕，…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757386.shtml",
-      "publishedAt": "2026-12-30T09:00:56+00:00"
-    },
-    {
-      "id": "news-c14b3e22325f0118",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "从千年古树到特色产业 西藏加查打造核桃文化馆",
-      "body": "30日，加查·千年核桃文化馆正式对公众开放，该馆依托…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757392.shtml",
-      "publishedAt": "2026-12-30T09:00:48+00:00"
-    },
-    {
-      "id": "news-a76b1abc560bafc8",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "光影迎新春！2026贺岁档2027元旦档电影片单发布",
-      "body": "12月28日，“电影，这一年”2026贺岁档…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757274.shtml",
-      "publishedAt": "2026-12-30T08:41:45+00:00"
-    },
-    {
-      "id": "news-c1f5623f395b6688",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "理响中国·一笔一画｜算好“三本账”，激活文艺创新创造澎湃动能",
-      "body": "监制：翟亚菲、杨璐",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757250.shtml",
-      "publishedAt": "2026-12-30T08:28:14+00:00"
-    },
-    {
-      "id": "news-1dca64cf43ef0636",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "文旅新探｜2026新探：山河有信，阅见中国",
-      "body": "头冰破水，冰碴在晨光里发亮。“冰把头”抬手示意，工人下…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10757246.shtml",
-      "publishedAt": "2026-12-30T08:26:30+00:00"
     },
     {
       "id": "news-d6fe8c3da8bd431a",
@@ -337,19 +402,6 @@
       "publishedAt": "2026-12-29T05:33:09+00:00"
     },
     {
-      "id": "news-e89d98cce812d952",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "大看台｜“城超”：“成”在何处，“超”向何方",
-      "body": "新华社北京12月27日电(记者林德韧、黄浩然)202…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
-      "publishedAt": "2026-12-29T04:00:19+00:00"
-    },
-    {
       "id": "news-6a1f224dbb8bea91",
       "type": "news",
       "category": "新闻 · 生活",
@@ -361,19 +413,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756486.shtml",
       "publishedAt": "2026-12-29T03:56:57+00:00"
-    },
-    {
-      "id": "news-06c05141e80b44e0",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026赛季中国足球女子职业联赛颁奖典礼在沈阳举行",
-      "body": "2026赛季中国足球女子职业联赛颁奖典礼28日…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756449.shtml",
-      "publishedAt": "2026-12-29T02:46:22+00:00"
     },
     {
       "id": "news-bc6f01e96f2673c0",
@@ -426,58 +465,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
       "publishedAt": "2026-12-28T07:37:08+00:00"
-    },
-    {
-      "id": "news-252e1cfd398b24ee",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "赛场对接82万余个岗位 湖南职规赛选手开启国赛备战",
-      "body": "12月25日至26日，第四届湖南省大学生职业规…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-28/10755849.shtml",
-      "publishedAt": "2026-12-28T03:07:29+00:00"
-    },
-    {
-      "id": "news-6027488a74169419",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "我国拟修法保障高素质专业化教师队伍建设",
-      "body": "12月28日，教师法修订草案提请十四届全国人大常委会第二十…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
-      "publishedAt": "2026-12-28T02:16:15+00:00"
-    },
-    {
-      "id": "news-fdf22466225dd45d",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "给大家提个醒：天气再冷，也记得开窗通风！",
-      "body": "入冬之后",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-28/10755737.shtml",
-      "publishedAt": "2026-12-27T23:59:10+00:00"
-    },
-    {
-      "id": "news-625966c8b45bf14a",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "AI会取代老师吗？",
-      "body": "智能辅导、智慧课堂、自适应学习……AI正在搭建各种场景渠道，与各个阶段的教育实…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
-      "publishedAt": "2026-12-27T23:53:00+00:00"
     }
   ]
 }
