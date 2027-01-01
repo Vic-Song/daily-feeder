@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T19:53:00.971705+00:00",
+  "generatedAt": "2027-01-01T06:58:26.299165+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,84 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-67a63c981bf865ea",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "文脉迎新年 郑州文博场所点亮跨年夜",
+      "body": "河南博物院在2027年迎来建院百年，借举办跨年夜活动契机，博物…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758440.shtml",
+      "publishedAt": "2027-01-01T05:45:45+00:00"
+    },
+    {
+      "id": "news-3ab1fc8b98aa7d21",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "中国内地2026年电影总票房超341亿元 《给阿嬷的情书》成超级黑马",
+      "body": "2027年1月1日，中国国家…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758437.shtml",
+      "publishedAt": "2027-01-01T05:43:21+00:00"
+    },
+    {
+      "id": "news-76e9e489c7b2f2d4",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2027第十一届粤澳杯男篮赛将开赛 粤澳两地相继开打",
+      "body": "记者1日从广东省篮球协会获悉，2027第十一…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758398.shtml",
+      "publishedAt": "2027-01-01T04:15:51+00:00"
+    },
+    {
+      "id": "news-ac5bf165d4be52fc",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "山东国风演艺“添彩”跨年夜 游客“入戏”启新岁",
+      "body": "“2026年，我演了300多场《趵突夜画》。跨年夜…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758360.shtml",
+      "publishedAt": "2027-01-01T02:36:21+00:00"
+    },
+    {
+      "id": "news-b4f882d977f493bb",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
+      "body": "火种盆中，火焰跃动，仿若心跳；冰面之上，表演者翩然滑行，…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758322.shtml",
+      "publishedAt": "2027-01-01T01:39:33+00:00"
+    },
+    {
+      "id": "news-ed36e9373736ba89",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "闽台乐韵共迎新年音乐会在福州举行",
+      "body": "作为“海峡和鸣·乐韵同源”音乐艺术交流活动的收官活动，以“海峡和…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758312.shtml",
+      "publishedAt": "2027-01-01T01:18:18+00:00"
+    },
     {
       "id": "news-3318ece5044b8310",
       "type": "news",
@@ -168,45 +246,6 @@
       "publishedAt": "2026-12-31T10:14:32+00:00"
     },
     {
-      "id": "news-39325757928b8f3c",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“和你在北京” 300多场精彩活动将点亮京城新春",
-      "body": "“和你在北京”首文科集团2027贺岁文化季新闻发…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10758068.shtml",
-      "publishedAt": "2026-12-31T10:12:07+00:00"
-    },
-    {
-      "id": "news-662076385e50002e",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "广电总局：加强现实生活和传统文化主题微短剧创作",
-      "body": "新华社北京12月31日电(记者白瀛)国家广播电视总…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10758061.shtml",
-      "publishedAt": "2026-12-31T09:34:43+00:00"
-    },
-    {
-      "id": "news-34201609bdbf5092",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "再现抬棺西征史诗！ 《寸土不让——左宗棠收复新疆》出版",
-      "body": "小说立足史实，全景再现左宗棠力排众议、舆榇…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10758054.shtml",
-      "publishedAt": "2026-12-31T09:11:34+00:00"
-    },
-    {
       "id": "news-082922cce8998823",
       "type": "news",
       "category": "新闻 · 体育",
@@ -220,19 +259,6 @@
       "publishedAt": "2026-12-31T09:11:02+00:00"
     },
     {
-      "id": "news-f8c52c9f648c00e8",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "《张岂之集》出版项目正式启动",
-      "body": "记者31日从陕西师范大学出版总社获悉，陕西师范大学出版总社与西北大学…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-31/10758035.shtml",
-      "publishedAt": "2026-12-31T09:02:27+00:00"
-    },
-    {
       "id": "news-45d35f9e92074a5e",
       "type": "news",
       "category": "新闻 · 体育",
@@ -244,32 +270,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-31/10758019.shtml",
       "publishedAt": "2026-12-31T08:50:50+00:00"
-    },
-    {
-      "id": "news-96308a0a87b8ab4c",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026-2027中国手球超级联赛男子联赛佛山赛区收官",
-      "body": "2026-2027中国手球超级联赛男子联赛…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-31/10757960.shtml",
-      "publishedAt": "2026-12-31T07:36:44+00:00"
-    },
-    {
-      "id": "news-1bea5420e448011e",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
-      "body": "“高老桩杯”2026中国汽车场地越野锦标…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
-      "publishedAt": "2026-12-31T06:29:41+00:00"
     },
     {
       "id": "news-ba29fb22ac2f207d",
@@ -400,71 +400,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-29/10756583.shtml",
       "publishedAt": "2026-12-29T07:17:31+00:00"
-    },
-    {
-      "id": "news-46f0c57a6dae9859",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "华南农业大学成立岭南茶学院 四院士领衔学术委员会",
-      "body": "华南农业大学28日成立岭南茶学院。该学院将依托华…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-29/10756557.shtml",
-      "publishedAt": "2026-12-29T06:54:36+00:00"
-    },
-    {
-      "id": "news-e30cf86733959952",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "“千万别穿珊瑚绒睡衣做饭”， 冲上热搜",
-      "body": "近日，话题“千万别穿珊瑚绒睡衣做饭了”登上热搜，引发网友热…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756510.shtml",
-      "publishedAt": "2026-12-29T05:33:09+00:00"
-    },
-    {
-      "id": "news-6a1f224dbb8bea91",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027年日历为何与2021年“一模一样”？",
-      "body": "元旦临近，有网友发现：2027年的公历日期、星期排布…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756486.shtml",
-      "publishedAt": "2026-12-29T03:56:57+00:00"
-    },
-    {
-      "id": "news-bc6f01e96f2673c0",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "明明吃着不咸，盐却超标了？这些食物都是藏盐大户，很多人天天在吃",
-      "body": "在日常生活中，人们往往习惯通过食物…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756403.shtml",
-      "publishedAt": "2026-12-29T01:52:29+00:00"
-    },
-    {
-      "id": "news-bba6f4c433437170",
-      "type": "news",
-      "category": "新闻 · 生活",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "别点！这种类型的“年度报告”，可能有风险",
-      "body": "来自生活栏目的一条消息，点击原文查看具体内容。",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
-      "publishedAt": "2026-12-28T23:52:01+00:00"
     }
   ]
 }
