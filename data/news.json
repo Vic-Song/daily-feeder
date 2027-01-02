@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T19:54:14.682003+00:00",
+  "generatedAt": "2027-01-02T06:23:39.474231+00:00",
   "source": "中国新闻网官方 RSS",
   "topics": [
     "文化",
@@ -11,6 +11,110 @@
   ],
   "failedTopics": [],
   "items": [
+    {
+      "id": "news-3b236b993eb47d31",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "青春之火燃动冰雪双城——长春大冬会火炬传递活动侧记",
+      "body": "新华社长春1月1日电(记者周万鹏、司晓帅)青春…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-02/10758941.shtml",
+      "publishedAt": "2027-01-02T06:10:21+00:00"
+    },
+    {
+      "id": "news-f2741414645b61b0",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "WCBA常规赛：四川队客场胜广东队",
+      "body": "2026—2027赛季中国女子篮球联赛(WCBA)常规赛第18…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-02/10758906.shtml",
+      "publishedAt": "2027-01-02T04:50:14+00:00"
+    },
+    {
+      "id": "news-c00ec75a83f8bd0a",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026中国汽车场地越野锦标赛收官",
+      "body": "“高老桩杯”2026中国汽车场地越野锦标赛(COC)总决赛1日…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-02/10758905.shtml",
+      "publishedAt": "2027-01-02T04:50:10+00:00"
+    },
+    {
+      "id": "news-424ebfb6981432a6",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "十载协作牵起灯彩之约 双宁灯会点亮高原古城",
+      "body": "题：十载协作牵起灯彩之约 双宁灯会点亮高原古城",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-02/10758896.shtml",
+      "publishedAt": "2027-01-02T04:43:44+00:00"
+    },
+    {
+      "id": "news-21babd06dd9ecdc7",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "（文化新纪行）鲁派内画跳出“壶”中天地 老手艺融入日常美学",
+      "body": "题：鲁派内画跳出“壶”中天地 老手艺融…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-02/10758895.shtml",
+      "publishedAt": "2027-01-02T04:43:38+00:00"
+    },
+    {
+      "id": "news-8e2ba5ab0455ae2b",
+      "type": "news",
+      "category": "新闻 · 教育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "多地联动共育技能人才 浙江永康“东迁西归”五年深耕记",
+      "body": "跨越山海，同心共进。自1996年启动实施以来…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/edu/2027/01-02/10758855.shtml",
+      "publishedAt": "2027-01-02T01:59:37+00:00"
+    },
+    {
+      "id": "news-a519ebb47d1f68b0",
+      "type": "news",
+      "category": "新闻 · 文化",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2027华山迎新音乐会在北峰之巅举行",
+      "body": "作为“五岳共迎第一缕阳光”联合行动的重要项目，以“智启华山·…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-02/10758840.shtml",
+      "publishedAt": "2027-01-02T01:51:35+00:00"
+    },
+    {
+      "id": "news-ca3e6524bf4af191",
+      "type": "news",
+      "category": "新闻 · 体育",
+      "icon": "▤",
+      "kicker": "A HEADLINE TO EXPLORE",
+      "title": "2026—2027赛季全国花样滑冰锦标赛在哈尔滨开幕",
+      "body": "1月1日，2026—2027赛季全国花样滑冰…",
+      "note": "新闻标题与导语节选 · 完整语境请见原文。",
+      "sourceName": "中国新闻网",
+      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-02/10758843.shtml",
+      "publishedAt": "2027-01-02T01:48:03+00:00"
+    },
     {
       "id": "news-7e4792d12932463c",
       "type": "news",
@@ -181,58 +285,6 @@
       "publishedAt": "2027-01-01T09:53:05+00:00"
     },
     {
-      "id": "news-4fa9ea9edb500e2c",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "京城民众登雄关迎新年",
-      "body": "1月1日清晨，北京昌平居庸关长城北关广场。发令枪一响，约2000名长城运动爱…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758585.shtml",
-      "publishedAt": "2027-01-01T09:51:02+00:00"
-    },
-    {
-      "id": "news-1674cf28e61ab589",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "青海西宁元旦环城赛开跑",
-      "body": "1月1日11时，西宁第五十四届元旦环城赛在青海体育中心南广场鸣枪开跑，67…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758558.shtml",
-      "publishedAt": "2027-01-01T09:10:00+00:00"
-    },
-    {
-      "id": "news-ea3f638a11df48a6",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "上海浦东2027迎新健康走 文旅消费活动接续登场",
-      "body": "1月1日上午，“浦东再出发奋进新征程”2027浦…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758555.shtml",
-      "publishedAt": "2027-01-01T09:08:28+00:00"
-    },
-    {
-      "id": "news-cfe2f213e2df8848",
-      "type": "news",
-      "category": "新闻 · 体育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "江苏扬州元旦迎新长跑鸣枪开跑 近万民众奔跑迎新年",
-      "body": "2027年1月1日，扬州市元旦迎新长跑活动举行。…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/ty/2027/01-01/10758553.shtml",
-      "publishedAt": "2027-01-01T08:49:57+00:00"
-    },
-    {
       "id": "news-c4e1167c32fbb037",
       "type": "news",
       "category": "新闻 · 文化",
@@ -244,45 +296,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758551.shtml",
       "publishedAt": "2027-01-01T08:43:54+00:00"
-    },
-    {
-      "id": "news-bc56521fda52eae7",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027年陕西新年戏曲晚会在西安举行",
-      "body": "2026年12月31日，由陕西省文化和旅游厅主办、陕西省戏曲…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758527.shtml",
-      "publishedAt": "2027-01-01T08:35:38+00:00"
-    },
-    {
-      "id": "news-f81e62940e738ccf",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "场次稳定票价持续回落 《2026中国电影市场数据洞察》发布",
-      "body": "2027年1月1日，猫眼研究院发布《2…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758524.shtml",
-      "publishedAt": "2027-01-01T08:34:58+00:00"
-    },
-    {
-      "id": "news-67a63c981bf865ea",
-      "type": "news",
-      "category": "新闻 · 文化",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "文脉迎新年 郑州文博场所点亮跨年夜",
-      "body": "河南博物院在2027年迎来建院百年，借举办跨年夜活动契机，博物…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/cul/2027/01-01/10758440.shtml",
-      "publishedAt": "2027-01-01T05:45:45+00:00"
     },
     {
       "id": "news-ba29fb22ac2f207d",
@@ -361,32 +374,6 @@
       "sourceName": "中国新闻网",
       "sourceUrl": "https://www.chinanews.com.cn/cj/shipin/2026/12-30/news1079420.shtml",
       "publishedAt": "2026-12-30T08:37:26+00:00"
-    },
-    {
-      "id": "news-913669febadf2fae",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "2027年面向港澳台招收研究生工作将于近期启动 国台办介绍情况",
-      "body": "12月30日，国务院台办举行例行新…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-30/10757093.shtml",
-      "publishedAt": "2026-12-30T02:55:43+00:00"
-    },
-    {
-      "id": "news-c56ea9af14284bda",
-      "type": "news",
-      "category": "新闻 · 教育",
-      "icon": "▤",
-      "kicker": "A HEADLINE TO EXPLORE",
-      "title": "国家高等教育智慧教育平台2.0正式发布",
-      "body": "昨天(29日)，教育部正式发布国家高等教育智慧教育平台2.…",
-      "note": "新闻标题与导语节选 · 完整语境请见原文。",
-      "sourceName": "中国新闻网",
-      "sourceUrl": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
-      "publishedAt": "2026-12-29T23:26:22+00:00"
     }
   ]
 }
